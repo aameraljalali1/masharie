@@ -1433,3 +1433,143 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 41,794 — Apache-2.0 — Python، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وصف GitHub فارغ وقت الفحص، فالوصف هنا من منشور فيسبوك، ولا يُعتمد لأي قرار مالي دون تحقق مستقل.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0GsHmFi526mrfLvmaLeTQFcu7Zebf6LA67cBQJyku5bZbsxF9TUboQKB8iooCqcJFl — لم تُثبّت ولم تُجرّب بعد.
+
+## 170. ai-website-cloner-template — `JCodesMore/ai-website-cloner-template`
+- **الرابط:** https://github.com/JCodesMore/ai-website-cloner-template
+- **وش تسوي:** قالب تعطيه رابط موقع فيحلّل واجهته عبر وكيل برمجة ذكاء اصطناعي ويعيد بناءها كمشروع Next.js نظيف بأمر واحد.
+- **النجوم والترخيص:** ⭐ 41,024 — MIT — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ الاستنساخ للواجهة الأمامية أساساً، ويُستخدم لمواقع تملك حق إعادة بنائها أو للدراسة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid028A5kvwmS2vUGwgLeuTB3Xy6a95vU2GM4v4fvWGGNNbWcGeTkn9cTsTXDL9V2mRiel&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 171. chatbot-template — `shadcn-ui/chatbot-template`
+- **الرابط:** https://github.com/shadcn-ui/chatbot-template
+- **وش تسوي:** قالب بداية بسيط لبناء تطبيق محادثة ذكاء اصطناعي بـNext.js وواجهات shadcn/ui يعمل عبر Vercel AI Gateway.
+- **النجوم والترخيص:** ⭐ 1,223 — MIT — TypeScript، آخر تحديث 2026-12-09
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مختلف عن satnaing/shadcn-admin المسجل سابقاً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid027KVWrE4droBEXGadr4frw6XH5Wp6ieSYBLeWg6RRLfmRjBXiNaE7jwuc3xXojdNPl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 172. DeepInfer — `deepseek-ai/DeepInfer`
+- **الرابط:** https://github.com/deepseek-ai/DeepInfer
+- **وش تسوي:** إطار استدلال عالي الأداء من DeepSeek لتشغيل نماذجها على نطاق واسع، مبني بشكل رئيسي على vLLM مع FlashMLA وDeepGEMM وتوازي خبراء MoE.
+- **النجوم والترخيص:** ⭐ 27,989 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أداة بنية تحتية لخوادم وعتاد قوي (NVIDIA SM100 أو Huawei Ascend 950) لا لجهاز شخصي عادي. أرقام النجوم اللحظية وtrending في المنشور ادعاءات لم أتحقق منها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid05pLqyFQSmqBzB6a7ZEARicE3hnyzWut48DdXtrWvSYnPzS2rXqNpKiCbQvW4SgLWl — لم تُثبّت ولم تُجرّب بعد.
+
+## 173. agency-agents — `msitarzewski/agency-agents`
+- **الرابط:** https://github.com/msitarzewski/agency-agents
+- **وش تسوي:** مكتبة شخصيات وكلاء ذكاء اصطناعي متخصصين (هندسة وتصميم وتسويق وغيرها) تُركّب في أدوات مثل Claude Code وCursor.
+- **النجوم والترخيص:** ⭐ 174,204 — MIT — Shell، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ هذا هو المستودع الصحيح، واسم motaarvisio/agency-agents الوارد بالجولة الثانية غير موجود في GitHub فلم يُضف.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02TdfG7nDXamNCJPKMvi5Yxrfywcs1u5EFKctk3Zu6nQYQQeiVbSfAQixjwk8AvDbQl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 174. Codex — `openai/codex`
+- **الرابط:** https://github.com/openai/codex
+- **وش تسوي:** وكيل برمجة خفيف من OpenAI يعمل في الطرفية ويفهم المشروع ويعدّل الكود.
+- **النجوم والترخيص:** ⭐ 137,967 — Apache-2.0 — Rust، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط من OpenAI.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid02dHZthoZ29J4G6ubvShuMKqqi4JSGNUUft8cKU4aoux8HQLdknD4cJyQyXb2vVNuXl — لم تُثبّت ولم تُجرّب بعد.
+
+## 175. AutoSwarm — `HKUDS/AutoSwarm`
+- **الرابط:** https://github.com/HKUDS/AutoSwarm
+- **وش تسوي:** منصة توحّد وكلاءك وتكسر حواجز السياق بينهم ليعملوا معاً، مع تطبيق سطح مكتب.
+- **النجوم والترخيص:** ⭐ 2,760 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ورد في المنشور باسم hkuds/openopc ثم أُعيدت تسميته في GitHub إلى HKUDS/AutoSwarm فأُضيف بالاسم الحالي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0KZMTtjRZn6JeYxoX5Hjg1ULhxKbNd9YzzsGW53AYQorhRdvC6Jy8ssBoqLDZQMBpl — لم تُثبّت ولم تُجرّب بعد.
+
+## 176. Unsloth — `unslothai/unsloth`
+- **الرابط:** https://github.com/unslothai/unsloth
+- **وش تسوي:** واجهة محلية لتشغيل وتدريب نماذج LLM والانتشار وضبطها الدقيق بسرعة وبذاكرة أقل.
+- **النجوم والترخيص:** ⭐ 83,339 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02jimcWp32skqCKqND1MtXKJs2bNQivHjM2pUxTLKKnMqVFDJhSbyo4u77z2k51uwbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 177. LLMs-from-scratch — `rasbt/LLMs-from-scratch`
+- **الرابط:** https://github.com/rasbt/LLMs-from-scratch
+- **وش تسوي:** بناء نموذج LLM شبيه بـChatGPT بـPyTorch من الصفر خطوة بخطوة، مرجع تعليمي.
+- **النجوم والترخيص:** ⭐ 109,844 — Apache-2.0 — Jupyter Notebook، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ظهر أيضاً عند Hicham Taleb فأُضيف مرة واحدة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid06QLTcbUxnfvqUvxgP34jkDWtNGrjwKe9r5hdvv3xJw9TWKKALbHcnQwqhpdUMrGWl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 178. Dify — `langgenius/dify`
+- **الرابط:** https://github.com/langgenius/dify
+- **وش تسوي:** مساحة عمل لبناء سير عمل وكلاء وخطوط RAG بدعم واسع للنماذج والأدوات، سحابياً أو باستضافة ذاتية.
+- **النجوم والترخيص:** ⭐ 162,858 — Apache-2.0 معدّلة بشروط إضافية — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ الترخيص معدّل فتُراجع شروطه قبل أي استخدام تجاري.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02b9CxiWuRs9bBF5VVjRQos9gzwtL4WXimRQTGuUhCSYonuTeUvRCNdhzfrdr2U3nFl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 179. n8n — `n8n-io/n8n`
+- **الرابط:** https://github.com/n8n-io/n8n
+- **وش تسوي:** منصة أتمتة سير عمل بقدرات ذكاء اصطناعي أصلية وأكثر من 400 تكامل، باستضافة ذاتية أو سحابية.
+- **النجوم والترخيص:** ⭐ 213,863 — ترخيص n8n الخاص (fair-code) — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مختلف عن n8n-io/nod المسجل سابقاً، ويُراجع ترخيصه قبل الاستخدام التجاري.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02nkhmJCA3vUhkRuspwYCtWJpGwwYZ9g6maDoLWgGQou2M3yZxqQUxGSNro6XiuMfWl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 180. Firecrawl — `firecrawl/firecrawl`
+- **الرابط:** https://github.com/firecrawl/firecrawl
+- **وش تسوي:** بنية معرفة تصل وكلاء الذكاء الاصطناعي بالويب لاستخراج محتوى المواقع وتحويله لبيانات جاهزة للنماذج.
+- **النجوم والترخيص:** ⭐ 219,378 — AGPL-3.0 — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ترخيص AGPL له التزامات عند التوزيع/التقديم كخدمة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0zGjzWfVQWeNjbmxzjMBVuDZcpUX6z9JY2CWmTSt4DQoqBtBH6HAarcu2hCuf5UNbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 181. Shannon — `KeygraphHQ/shannon`
+- **الرابط:** https://github.com/KeygraphHQ/shannon
+- **وش تسوي:** مختبر اختراق ذكاء اصطناعي لتطبيقات الويب والـAPIs يحلّل الكود وينفذ استغلالات حقيقية لإثبات الثغرات.
+- **النجوم والترخيص:** ⭐ 52,950 — AGPL-3.0 — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أداة هجومية لا تُستخدم إلا على أنظمة تملك تصريحاً صريحاً باختبارها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02am9RxLorVhCT6etdHSvPB2VnHYq4qxVzJ2dxc2RiwusRMU4cgE6AHhyBqJ1VrdKzl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 182. deer-flow — `bytedance/deer-flow`
+- **الرابط:** https://github.com/bytedance/deer-flow
+- **وش تسوي:** إطار وكيل فائق طويل الأفق من ByteDance ينسّق وكلاء فرعيين وذاكرة وبيئات معزولة للبحث والبرمجة والإنشاء.
+- **النجوم والترخيص:** ⭐ 86,377 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/1293005999635171/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 183. hermes-agent — `NousResearch/hermes-agent`
+- **الرابط:** https://github.com/NousResearch/hermes-agent
+- **وش تسوي:** وكيل ذكاء اصطناعي من Nous Research «ينمو معك» ويتعلم من الاستخدام.
+- **النجوم والترخيص:** ⭐ 270,645 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02AHWQLbqtWk7rZKeNxHXcmMGqC81CSB9kTdevohxaCM3WHTSTEp76LrDHypp3Zfw4l — لم تُثبّت ولم تُجرّب بعد.
+
+## 184. OpenClaw — `openclaw/openclaw`
+- **الرابط:** https://github.com/openclaw/openclaw
+- **وش تسوي:** مساعد ذكاء اصطناعي شخصي مستضاف ذاتياً يعمل على أي نظام ومنصة وينفذ مهام حقيقية.
+- **النجوم والترخيص:** ⭐ 396,009 — MIT — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكيل بصلاحيات واسعة فلا يُمنح حسابات أو صلاحيات دون مراجعة وعزل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0YCv9KahXxZ11tinR6ce5ndvA835QQ8oc9RuCTY9FWtqkjQQitSBGzHgzyWV2WRLgl — لم تُثبّت ولم تُجرّب بعد.
+
+## 185. Ollama — `ollama/ollama`
+- **الرابط:** https://github.com/ollama/ollama
+- **وش تسوي:** تشغيل نماذج لغوية مفتوحة محلياً (DeepSeek وQwen وGemma وغيرها) بأوامر بسيطة.
+- **النجوم والترخيص:** ⭐ 189,946 — MIT — Go، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ظهر أيضاً عند إبراهيم زكى فأُضيف مرة واحدة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0YCv9KahXxZ11tinR6ce5ndvA835QQ8oc9RuCTY9FWtqkjQQitSBGzHgzyWV2WRLgl — لم تُثبّت ولم تُجرّب بعد.
+
+## 186. autoresearch — `karpathy/autoresearch`
+- **الرابط:** https://github.com/karpathy/autoresearch
+- **وش تسوي:** وكلاء يديرون دورة بحث تعلم آلة كاملة تلقائياً على GPU واحد انطلاقاً من ملف تعليمات.
+- **النجوم والترخيص:** ⭐ 101,955 — لا ملف ترخيص وجدته في الجذر وقت الفحص — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ غياب الترخيص يعني حقوق النشر محفوظة افتراضياً فلا يُعاد توزيعه دون إذن.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0V6viGg8NJ4hpS6YfNqGz1Ejhgn5Y8rvDBNLP91MK9FobLMB5qJ1P1tExSzigSY65l&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 187. skills — `mattpocock/skills`
+- **الرابط:** https://github.com/mattpocock/skills
+- **وش تسوي:** مهارات وكلاء برمجة يومية للمهندسين، صغيرة وقابلة للتركيب، من مجلد .agents الخاص بصاحبها.
+- **النجوم والترخيص:** ⭐ 344,947 — MIT — Shell، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُراجع أي مهارة قبل تفعيلها لأنها تعليمات تنفذها الوكلاء.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid0WFFAvJgsb7FffEZUYWgDnAmr9W7nypMSMdYL1fjcSf9tTXV6akjNfURcS9vdj3WGl — لم تُثبّت ولم تُجرّب بعد.
+
+## 188. shrink-anything — `EL4CTEO/shrink-anything`
+- **الرابط:** https://github.com/EL4CTEO/shrink-anything
+- **وش تسوي:** يحذف الكود والملفات والتبعيات والأصول الميتة من أي قاعدة كود ولا يبقي الحذف إلا إذا بقيت اختباراتك ناجحة.
+- **النجوم والترخيص:** ⭐ 624 — MIT — Rust، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ظهر أيضاً عند The World of Data فأُضيف مرة واحدة، ولا يُشغّل إلا على نسخة تحت تحكم الإصدارات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0PCbEutgPz4hEC82aVX1LwUhCdQsRt5XHu4kCed2Q1hPTpnqDNNP9bJ3Dis4ih4kyl — لم تُثبّت ولم تُجرّب بعد.
+
+## 189. Pinky — `DIYgod/pinky`
+- **الرابط:** https://github.com/DIYgod/pinky
+- **وش تسوي:** يتيح للذكاء الاصطناعي استخدام آيفونك أو أندرويدك وأنت في الحلقة، من أي وكيل MCP أو من Pinky نفسه على الهاتف.
+- **النجوم والترخيص:** ⭐ 3,371 — Apache-2.0 — Go، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تحكم بالهاتف فلا يُربط بجهازك الأساسي أو حساباتك دون مراجعة وعزل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0uu3BYqbAv1oJWaAVEFoscfPrAyNyF4Grmuv3DvupaK3PDJeawjZPuQm15CuuvZgvl — لم تُثبّت ولم تُجرّب بعد.
