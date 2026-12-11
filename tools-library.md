@@ -2834,3 +2834,283 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 29,412 — Apache-2.0، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/groups/2178368982486875/permalink/4561729404150809/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 370. node — `nodejs/node`
+- **الرابط:** https://github.com/nodejs/node
+- **وش تسوي:** بيئة تشغيل Node.js لجافاسكريبت خارج المتصفح
+- **النجوم والترخيص:** ⭐ 123,728 — MIT (ملف LICENSE)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0mpRt86npzYVdh1yVhqpSPXRxfF8ti3uQFs8ZQii3gFkFhTDAVMbVTW5PEnwRUZktl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 371. Files — `files-community/Files`
+- **الرابط:** https://github.com/files-community/Files
+- **وش تسوي:** مدير ملفات حديث لويندوز لتنظيم الملفات والمجلدات
+- **النجوم والترخيص:** ⭐ 47,180 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid035mRLRBJcTRJhrjtnwfdM8HFLK5uemXUESKjsq19kzctj2h2yRk8sR4CpzzVDYeqxl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 372. invidious — `iv-org/invidious`
+- **الرابط:** https://github.com/iv-org/invidious
+- **وش تسوي:** واجهة بديلة خفيفة ليوتيوب تركز على الخصوصية
+- **النجوم والترخيص:** ⭐ 26,367 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02W2A2MjJeNzGdmn8pv48W47gBJn4TmXq9e3PvViXC1p1PC13tTy3qP3TJqzA4EEApl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 373. Awesome-Hacking — `Hack-with-Github/Awesome-Hacking`
+- **الرابط:** https://github.com/Hack-with-Github/Awesome-Hacking
+- **وش تسوي:** مجموعة قوائم Awesome لموارد الأمن واختبار الاختراق
+- **النجوم والترخيص:** ⭐ 127,899 — CC0-1.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02VgViqqccEc1DLNZXnCYoPnZPaDmxxg2MA3ogjhkN54ajrRPLJTWEodTwdqgATMgHl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 374. helium — `imputnet/helium`
+- **الرابط:** https://github.com/imputnet/helium
+- **وش تسوي:** متصفح ويب سريع يركز على الخصوصية مبني على Chromium
+- **النجوم والترخيص:** ⭐ 23,641 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02i1AnXWSNXFrSWEpRR7nsPQ1nrV4Qea7gtQ4G1nv2Tr69S8RQAp8N3hMVD5uio5EQl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 375. bevy — `bevyengine/bevy`
+- **الرابط:** https://github.com/bevyengine/bevy
+- **وش تسوي:** محرك ألعاب بسيط معتمد على البيانات بلغة Rust
+- **النجوم والترخيص:** ⭐ 50,362 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02YoTbKqQfjxq5LebzcwqA1QSjT67B8f6X8MjhpMLjwYuaVgguEMyUgQ2GB99EJkP1l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 376. alacritty — `alacritty/alacritty`
+- **الرابط:** https://github.com/alacritty/alacritty
+- **وش تسوي:** محاكي طرفية سريع متعدد المنصات بـ OpenGL وRust
+- **النجوم والترخيص:** ⭐ 66,584 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02o2egMxYefPkVRsLJUavLkwPR2y4X1ikzSoVxcyp5En98tGJkgVjgec69AEoCHQ5al&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 377. metabase — `metabase/metabase`
+- **الرابط:** https://github.com/metabase/metabase
+- **وش تسوي:** أداة تحليلات ولوحات بيانات للاستعلام من قواعد البيانات
+- **النجوم والترخيص:** ⭐ 50,889 — AGPL / ترخيص Metabase التجاري (مختلط حسب الملف)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02hNFohmhStmsKf8i4k7Y3s7HeUxr3q3d1ALodr6iVn7gWpZF3fT5hjLtsctNCYbvdl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 378. react-native — `react/react-native`
+- **الرابط:** https://github.com/react/react-native
+- **وش تسوي:** إطار بناء تطبيقات جوال أصلية بـ React
+- **النجوم والترخيص:** ⭐ 127,100 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid08M39BsFa9eTyQYeSaL7AAVzEe7JmiC15canzsQZ9g8mubqCVnizRT2JA11fWJXugl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 379. PayloadsAllTheThings — `swisskyrepo/PayloadsAllTheThings`
+- **الرابط:** https://github.com/swisskyrepo/PayloadsAllTheThings
+- **وش تسوي:** قائمة payloads وتقنيات تجاوز لأمن تطبيقات الويب وCTF
+- **النجوم والترخيص:** ⭐ 83,413 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0iEATwSK7PgsDPh3QXiMstKekztbd9TgQajdWvEssJTu2pnrKDVE3XJ3Ai3Hw8u1il&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 380. clash-verge-rev — `clash-verge-rev/clash-verge-rev`
+- **الرابط:** https://github.com/clash-verge-rev/clash-verge-rev
+- **وش تسوي:** عميل بروكسي بواجهة رسومية حديثة لويندوز وماك ولينكس
+- **النجوم والترخيص:** ⭐ 163,808 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0xyPTFJ17cbVbxvB7sWvWk7R8sRyHPfX435EHugcGnn3V9eoeFAArmvseR2PgoDKbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 381. v2rayN — `2dust/v2rayN`
+- **الرابط:** https://github.com/2dust/v2rayN
+- **وش تسوي:** عميل بروكسي بواجهة رسومية يدعم Xray وsing-box
+- **النجوم والترخيص:** ⭐ 122,617 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02yQBJYYhzbup3WCakiXug1E9BQQP9GYD1HFJ9vMpK3V2YsHx7FMGMvBQ1zLPhRzsJl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 382. worker755 — `gulivan/worker755`
+- **الرابط:** https://github.com/gulivan/worker755
+- **وش تسوي:** مشروع Worker 755: مدير ذكاء اصطناعي يعتقد أنك وكيل فرعي
+- **النجوم والترخيص:** ⭐ 266 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid032zSCbGkba76WPqEB7yWYxSQDAdn526BZZsZn1kw3r21k8v1NR4JQ1m5yKoJRq12Tl — لم تُثبّت ولم تُجرّب بعد.
+
+## 383. open-webui-talora-ai-workspace — `kenzz-devv/open-webui-talora-ai-workspace`
+- **الرابط:** https://github.com/kenzz-devv/open-webui-talora-ai-workspace
+- **وش تسوي:** مساحة عمل ذكاء اصطناعي مبنية على Open WebUI لتعاون الفرق
+- **النجوم والترخيص:** ⭐ 42 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid05EBTUfNgY4QpWMYwXafzoodVNAE48HGtwwv1x5M1eRrzGhMsR1dv1QZBPY7RoFzJl — لم تُثبّت ولم تُجرّب بعد.
+
+## 384. deepseek-v3-jax — `Vaibhaav-Tiwari/deepseek-v3-jax`
+- **الرابط:** https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax
+- **وش تسوي:** نسخة مبسطة من معمارية DeepSeek V3 في JAX نقي
+- **النجوم والترخيص:** ⭐ 290 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid029bKtjp7W2SrUah7hZ49ofCvPY2pAJrCYVNNGsenWoVtZp7cmmVUy59eT3YzjZDmJl — لم تُثبّت ولم تُجرّب بعد.
+
+## 385. llm.asm — `alesha-pro/llm.asm`
+- **الرابط:** https://github.com/alesha-pro/llm.asm
+- **وش تسوي:** مشاريع نماذج لغوية بلغة التجميع x86-64 دون تبعيات
+- **النجوم والترخيص:** ⭐ 7,049 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0zjPLSEXcKHt54iLVRxhCNGgQktmr2N6LFGYuzKUPmTgLaFoVY5XVeZAfmtxGxSYKl — لم تُثبّت ولم تُجرّب بعد.
+
+## 386. tsuzuri — `MaryCache/tsuzuri`
+- **الرابط:** https://github.com/MaryCache/tsuzuri
+- **وش تسوي:** مهارة وأداة عرض يابانية باسم tsuzuri
+- **النجوم والترخيص:** ⭐ 193 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02p1KppKaUQqBCXtSX37Xvy1nrSGcBWUw2QDbhJtqcGqLrvWSJMWt4BeG4dNzRnVuSl — لم تُثبّت ولم تُجرّب بعد.
+
+## 387. toyxyz_RGBMocap — `toyxyz/toyxyz_RGBMocap`
+- **الرابط:** https://github.com/toyxyz/toyxyz_RGBMocap
+- **وش تسوي:** تطبيق ويندوز يحوّل الفيديو إلى أنيميشن بشري قابل للتحرير بمعالجة محلية
+- **النجوم والترخيص:** ⭐ 5,135 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/reel/1636552691215205/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 388. family-migration-story — `f/family-migration-story`
+- **الرابط:** https://github.com/f/family-migration-story
+- **وش تسوي:** مهارة Claude Code تولّد من شجرة عائلة تقريراً وفيديو خريطة لهجرة العائلة
+- **النجوم والترخيص:** ⭐ 291 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02ffk84cXj7JMqqfA6JxyCDDLZseYnS5YLhfcjzPEPMfJUy3VhqnXQjeWv9Bfjuzbil — لم تُثبّت ولم تُجرّب بعد.
+
+## 389. sprite-stacking — `danielwh2/sprite-stacking`
+- **الرابط:** https://github.com/danielwh2/sprite-stacking
+- **وش تسوي:** مهارة وكيل تحوّل زوايا بكسل آرت إلى سبرايت شبه ثلاثي الأبعاد قابل للتدوير
+- **النجوم والترخيص:** ⭐ 2,270 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0d4NkcayFRbQTdnz2w82VZ19wFkbkbu3N58XHA3QkumDjVBU4tEc5uj54xKZoM3Cxl — لم تُثبّت ولم تُجرّب بعد.
+
+## 390. pawn — `d3xvn/pawn`
+- **الرابط:** https://github.com/d3xvn/pawn
+- **وش تسوي:** نموذج شطرنج Transformer صغير يلعب دون بحث
+- **النجوم والترخيص:** ⭐ 363 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0dJh12bzdzSfGqf12KNAt37SrzAZE6rMLy7Lctw985sznECZyXjoA6kx66X1CfpqGl — لم تُثبّت ولم تُجرّب بعد.
+
+## 391. skills — `skillland-io/skills`
+- **الرابط:** https://github.com/skillland-io/skills
+- **وش تسوي:** مهارات لفحص مهارات الوكيل وإصلاحها لـ Claude Code وCodex وCursor
+- **النجوم والترخيص:** ⭐ 158 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02mKGRQ7u8op46bvUM5U6FU3jhd8YmmoHADvVtCozH72d8VY6BUUVrDnxQWb7HTRbdl — لم تُثبّت ولم تُجرّب بعد.
+
+## 392. brag — `latent-spaces/brag`
+- **الرابط:** https://github.com/latent-spaces/brag
+- **وش تسوي:** مهارة Claude Code لتحويل مشروعك إلى عرض ترويجي
+- **النجوم والترخيص:** ⭐ 24,010 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0qKYoPPU9tSPvbMz31ZfuYKA4nz8n5fD7LxvJSp3TkCUhCM3jNi8GJ8fK6U6AmWPWl — لم تُثبّت ولم تُجرّب بعد.
+
+## 393. jev-ultrafast — `browser-use/jev-ultrafast`
+- **الرابط:** https://github.com/browser-use/jev-ultrafast
+- **وش تسوي:** وكيل ويب سريع لأتمتة المتصفح من browser-use
+- **النجوم والترخيص:** ⭐ 25,004 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02yDnGYjtQYk3yUrPJnp35pKP9BCNkJ9K4KQxwWTaQDsS4GCPtfPsYbjyA3Kk7BHZGl — لم تُثبّت ولم تُجرّب بعد.
+
+## 394. GeminiWatermarkTool — `allenk/GeminiWatermarkTool`
+- **الرابط:** https://github.com/allenk/GeminiWatermarkTool
+- **وش تسوي:** أداة للتعامل مع العلامة المائية لصور Gemini وVeo
+- **النجوم والترخيص:** ⭐ 3,139 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02Xt8pvck3QNc1HYCbvgtfXWNuTyWh5G9adDaDuLrtMkGP52ySNV65SPJzEwtYbVhTl — لم تُثبّت ولم تُجرّب بعد.
+
+## 395. how-to-train-your-gpt — `raiyanyahya/how-to-train-your-gpt`
+- **الرابط:** https://github.com/raiyanyahya/how-to-train-your-gpt
+- **وش تسوي:** كتاب تفاعلي لبناء وتدريب نموذج لغة من الصفر
+- **النجوم والترخيص:** ⭐ 4,297 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02zNHYKp89XaES13WeR9misPHTx7BjFWzrtLjXyFA1zSLZ6hM6omXHfA2CKZFQ4nhAl — لم تُثبّت ولم تُجرّب بعد.
+
+## 396. system-design-primer — `donnemartin/system-design-primer`
+- **الرابط:** https://github.com/donnemartin/system-design-primer
+- **وش تسوي:** دليل تصميم الأنظمة والاستعداد لمقابلاتها
+- **النجوم والترخيص:** ⭐ 380,051 — CC (ملف LICENSE.txt)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02LdWRU4MgyPea2UbzCs9WqKUWM6tB2HasU9mzp5Ba29xcE4hTrNtooZtMN2kGCtgrl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 397. homemade-machine-learning — `trekhleb/homemade-machine-learning`
+- **الرابط:** https://github.com/trekhleb/homemade-machine-learning
+- **وش تسوي:** تنفيذ خوارزميات تعلم آلة ببايثون مع عروض Jupyter
+- **النجوم والترخيص:** ⭐ 24,886 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02hNmo2U7iExcLxAjz2Gyxv91gFp6gSrDNrQuTAEKo2TCKcYormueShjW4Pit2Y2YEl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 398. langgraph — `langchain-ai/langgraph`
+- **الرابط:** https://github.com/langchain-ai/langgraph
+- **وش تسوي:** إطار LangGraph لبناء وكلاء ذكاء اصطناعي مرنين
+- **النجوم والترخيص:** ⭐ 46,191 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 399. pydantic-ai — `pydantic/pydantic-ai`
+- **الرابط:** https://github.com/pydantic/pydantic-ai
+- **وش تسوي:** إطار وكلاء ذكاء اصطناعي من فريق Pydantic
+- **النجوم والترخيص:** ⭐ 21,652 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 400. semantic-kernel — `microsoft/semantic-kernel`
+- **الرابط:** https://github.com/microsoft/semantic-kernel
+- **وش تسوي:** إطار مايكروسوفت لبناء وكلاء وتطبيقات ذكاء اصطناعي
+- **النجوم والترخيص:** ⭐ 28,869 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 401. servers — `modelcontextprotocol/servers`
+- **الرابط:** https://github.com/modelcontextprotocol/servers
+- **وش تسوي:** خوادم بروتوكول MCP المرجعية
+- **النجوم والترخيص:** ⭐ 92,759 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 402. letta — `letta-ai/letta`
+- **الرابط:** https://github.com/letta-ai/letta
+- **وش تسوي:** وكلاء ذكاء اصطناعي بذاكرة طويلة الأمد
+- **النجوم والترخيص:** ⭐ 25,718 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 403. camel — `camel-ai/camel`
+- **الرابط:** https://github.com/camel-ai/camel
+- **وش تسوي:** إطار أنظمة وكلاء متعددين
+- **النجوم والترخيص:** ⭐ 18,108 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 404. agentscope — `agentscope-ai/agentscope`
+- **الرابط:** https://github.com/agentscope-ai/agentscope
+- **وش تسوي:** منصة بناء تطبيقات وكلاء ذكاء اصطناعي
+- **النجوم والترخيص:** ⭐ 37,446 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 405. mastra — `mastra-ai/mastra`
+- **الرابط:** https://github.com/mastra-ai/mastra
+- **وش تسوي:** إطار وكلاء ذكاء اصطناعي بلغة TypeScript
+- **النجوم والترخيص:** ⭐ 30,149 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 406. SWE-agent — `SWE-agent/SWE-agent`
+- **الرابط:** https://github.com/SWE-agent/SWE-agent
+- **وش تسوي:** وكيل برمجة لحل مسائل GitHub
+- **النجوم والترخيص:** ⭐ 20,967 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid021eZp52Byzi1PxCPkhAXmfJrbYaWCffdyDU76vQq7iQxzM3fmyvgacmkxqCNLxXUBl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 407. FreeDomain — `DigitalPlatDev/FreeDomain`
+- **الرابط:** https://github.com/DigitalPlatDev/FreeDomain
+- **وش تسوي:** خدمة نطاقات مجانية
+- **النجوم والترخيص:** ⭐ 210,853 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0KRHvT2H5NsLmXxwHkWzA3HEc5BD7ztLdUtzhhaNGAkdNK8SVFdhwE93gGy9CuAvzl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 408. i-have-adhd — `ayghri/i-have-adhd`
+- **الرابط:** https://github.com/ayghri/i-have-adhd
+- **وش تسوي:** مهارة لمخرجات ذكاء اصطناعي مختصرة وواضحة
+- **النجوم والترخيص:** ⭐ 66,090 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid022q8SiYBR2vZeLq5kBKQGeKTCMisdfh29HvwB9esfHMg8csAMY3bC7jwoJJoBpFGjl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 409. learn-harness-engineering — `walkinglabs/learn-harness-engineering`
+- **الرابط:** https://github.com/walkinglabs/learn-harness-engineering
+- **وش تسوي:** دورة هندسة بيئات وكلاء البرمجة من الصفر
+- **النجوم والترخيص:** ⭐ 27,115 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0MqAoW7kSUtY1F97eT32LoqpKr4EiUhFhysaCrUttf1HPKLPtkVqhapiJ5wWyUzBbl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
