@@ -1853,3 +1853,143 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 1,807 — MIT، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مهارة واحدة؛ تُراجع قبل التفعيل.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid02YCPizovqP5YSFPrjzmFtMMRoFcQR8osutm59iSyuDfSaJAsBvfDEXzPhtMA6eTJCl — لم تُثبّت ولم تُجرّب بعد.
+
+## 230. Open WebUI — `open-webui/open-webui`
+- **الرابط:** https://github.com/open-webui/open-webui
+- **وش تسوي:** واجهة ذكاء اصطناعي سهلة الاستخدام تدعم Ollama وOpenAI API
+- **النجوم والترخيص:** ⭐ 160,823 — ترخيص Open WebUI المخصص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ترخيصه مخصص (Open WebUI License) لا MIT، تُراجع شروطه قبل الاستخدام التجاري.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid026RKHR2BGWjwi4HKNLxThujNsQrANuzG9Rsw8LUWf8ccis2Viy4dTwMhbryswUnuQl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 231. oh-my-claudecode — `Yeachan-Heo/oh-my-claudecode`
+- **الرابط:** https://github.com/Yeachan-Heo/oh-my-claudecode
+- **وش تسوي:** تنسيق متعدد الوكلاء بأسلوب الفرق لـClaude Code
+- **النجوم والترخيص:** ⭐ 41,322 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ادعاء توفير ساعات أسبوعياً في المنشور لم أتحقق منه؛ تُراجع المهارات قبل التفعيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02pegPXDjW9X9NP2U5uMT2Q2DPkgTPVaqs7A5kQmj7nZcKAKZq7ycxsEo9TFiGKM2ml&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 232. Huginn — `huginn/huginn`
+- **الرابط:** https://github.com/huginn/huginn
+- **وش تسوي:** إنشاء وكلاء يراقبون الويب ويتصرفون نيابة عنك (أتمتة ذاتية الاستضافة)
+- **النجوم والترخيص:** ⭐ 50,759 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكلاء يعملون بالخلفية، تُراجع الصلاحيات قبل الربط بحسابات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0wp7eJvN9R9gFx2CjbiBwwQymNmqS9vhsHmqU9cRwBpDhAKcBqGg5e24qqyk9oWt3l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 233. Scrapling — `D4Vinci/Scrapling`
+- **الرابط:** https://github.com/D4Vinci/Scrapling
+- **وش تسوي:** إطار Python لكشط الويب من طلب واحد إلى زحف كامل
+- **النجوم والترخيص:** ⭐ 109,040 — BSD-3-Clause، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وصف «الأفضل» ادعاء تسويقي؛ يُراعى احترام شروط المواقع المستهدفة عند الكشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid027FhBPPgpkH9HzUQQsupf5UjeqWPkzAEpHBHrvgTaR5Au5Mz2EBTar7uWEgLWWTpBl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 234. Trivy — `aquasecurity/trivy`
+- **الرابط:** https://github.com/aquasecurity/trivy
+- **وش تسوي:** فحص الثغرات وسوء الإعدادات والأسرار وSBOM في الحاويات وKubernetes والمستودعات والسحابة
+- **النجوم والترخيص:** ⭐ 40,160 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أداة أمنية معروفة من Aqua Security.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0cLfb5sTMaYkYKg5wYwF5Ta5ygxPTLqcogJrvf7VFJ2kEfxJ3z8fmXBdhjm6BZHrMl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 235. prompts.chat — `f/prompts.chat`
+- **الرابط:** https://github.com/f/prompts.chat
+- **وش تسوي:** مشاركة واكتشاف وتجميع البرومبتات من المجتمع مع استضافة ذاتية (سابقاً Awesome ChatGPT Prompts)
+- **النجوم والترخيص:** ⭐ 179,849 — ترخيص مزدوج بحسب ملف LICENSE، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ كان اسمه Awesome ChatGPT Prompts؛ ترخيص مزدوج يُراجع قبل إعادة الاستخدام.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02kAKe3bAbEjggjrfoNWvncW4BYnjKrHfFVA4gT1L2Kk42fXYG54ZqbKvwEigtGTzxl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 236. IT Tools — `CorentinTh/it-tools`
+- **الرابط:** https://github.com/CorentinTh/it-tools
+- **وش تسوي:** مجموعة أدوات أونلاين عملية للمطورين
+- **النجوم والترخيص:** ⭐ 41,480 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0wkx9gvbVDLrVJm2ZPNvcG4AbSveSD8bmU5q41zt1mre47SKQUdpf9g84T8NfgkRGl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 237. Claude Skills (alirezarezvani) — `alirezarezvani/claude-skills`
+- **الرابط:** https://github.com/alirezarezvani/claude-skills
+- **وش تسوي:** مكتبة مهارات ووكلاء جاهزة لـClaude Code ومساعدي برمجة آخرين
+- **النجوم والترخيص:** ⭐ 31,175 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أعداد المهارات في المنشور ادعاءات لم أتحقق منها؛ تُراجع المهارات قبل التفعيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/1577972263731854/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 238. Codex Plugin for Claude Code — `openai/codex-plugin-cc`
+- **الرابط:** https://github.com/openai/codex-plugin-cc
+- **وش تسوي:** إضافة لتشغيل Codex من داخل Claude Code للمراجعة وتفويض المهام
+- **النجوم والترخيص:** ⭐ 35,868 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ من OpenAI نفسها بحسب مالك المستودع.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/911710578647777/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 239. ARTEMIS — `google/artemis`
+- **الرابط:** https://github.com/google/artemis
+- **وش تسوي:** تحويل تعليمات اللغة الطبيعية إلى أتمتة أندرويد، يتكامل مع مساعدي البرمجة
+- **النجوم والترخيص:** ⭐ 18,945 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ نسبة نجاح 99%+ ادعاء المشروع نفسه لم أتحقق منه.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02enwSRpTXZJuMQZfymebniXjYmNQEcpUwVxv3vYbfMJUE9fxhjHZp7iT3A71BgwKNl — لم تُثبّت ولم تُجرّب بعد.
+
+## 240. DESIGN.md — `google-labs-code/design.md`
+- **الرابط:** https://github.com/google-labs-code/design.md
+- **وش تسوي:** صيغة مواصفات لوصف الهوية البصرية ونظام التصميم لوكلاء البرمجة بشكل دائم ومنظم
+- **النجوم والترخيص:** ⭐ 29,920 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مواصفة صيغة لا أداة تنفيذية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02EkKgXsNjZZSHzuPK7zohZpetdA9cpeHuLztV53xhYcFrHmjsFEjZ9BrKzULRwxDUl — لم تُثبّت ولم تُجرّب بعد.
+
+## 241. OpenCreator — `krillinai/OpenCreator`
+- **الرابط:** https://github.com/krillinai/OpenCreator
+- **وش تسوي:** مساحة عمل ذكاء اصطناعي لصناع المحتوى: ترجمة ودبلجة فيديو وصور وصوت وتحرير بالوكلاء
+- **النجوم والترخيص:** ⭐ 15,043 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ كان اسمه KrillinAI.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0HN8QiDCETmo1VKdQ75aM2tuqgdGaqzH47tjdN1kebYXmTVihRVC66KVjEPd5iC7pl — لم تُثبّت ولم تُجرّب بعد.
+
+## 242. Scarlet — `Forward-Future/scarlet`
+- **الرابط:** https://github.com/Forward-Future/scarlet
+- **وش تسوي:** محرر فيديو بالذكاء الاصطناعي لأنظمة macOS وWindows
+- **النجوم والترخيص:** ⭐ 1,888 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مشروع حديث صغير نسبياً، ووصف المنشور أوسع من وصف المستودع.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid024PudwPbw5mT5MfWhdE3fJkkka17qSrJEDu92cBNLcE5wrRz9for9V9moMVeaPjXal — لم تُثبّت ولم تُجرّب بعد.
+
+## 243. FFmpeg Skill — `kajisho5/ffmpeg-skill`
+- **الرابط:** https://github.com/kajisho5/ffmpeg-skill
+- **وش تسوي:** مهارة تمنح وكلاء البرمجة محرر فيديو محلياً بـFFmpeg مع خادم MCP، بلا سحابة ولا مفاتيح API
+- **النجوم والترخيص:** ⭐ 15,950 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُراجع المهارة قبل التفعيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0rV38Ukn4uNHwxsiZtFRCPojR4KULdn5fdrWKhRRWYaCRzUzmW2o9gBz5qxZKpmEel — لم تُثبّت ولم تُجرّب بعد.
+
+## 244. Agent Autoloop — `KKKKhazix/agent-autoloop`
+- **الرابط:** https://github.com/KKKKhazix/agent-autoloop
+- **وش تسوي:** وكيل سطر أوامر مستقل يعمل في الخلفية ويتابع المهام ولا يقاطعك إلا عند عدم اليقين
+- **النجوم والترخيص:** ⭐ 7,347 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكيل يعمل بالخلفية، تُراجع صلاحياته وإشعاراته قبل الربط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02JM3NnHBNmu34HsEQ9Kh6YdmvWTkTiUYs7m2NjdKgCb2kJcSMpHfZbxmncZuyqMpUl — لم تُثبّت ولم تُجرّب بعد.
+
+## 245. Paperclip — `paperclipai/paperclip`
+- **الرابط:** https://github.com/paperclipai/paperclip
+- **وش تسوي:** تطبيق مفتوح المصدر لإدارة وكلاء الذكاء الاصطناعي في العمل
+- **النجوم والترخيص:** ⭐ 121,118 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تشبيه «كشركة» من المنشور.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02k5c78VnnetZLpdpuDkDq8bUNvSg8j6BFituM51NTTKkjm6sTms5fLdDBG8FiLi8wl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 246. Data Science for Beginners — `microsoft/Data-Science-For-Beginners`
+- **الرابط:** https://github.com/microsoft/Data-Science-For-Beginners
+- **وش تسوي:** منهج مايكروسوفت لعلم البيانات للمبتدئين: 10 أسابيع و20 درساً
+- **النجوم والترخيص:** ⭐ 38,311 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى تعليمي من مايكروسوفت.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/groups/2178368982486875/permalink/4561729404150809/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 247. Awesome Data Science — `academic/awesome-datascience`
+- **الرابط:** https://github.com/academic/awesome-datascience
+- **وش تسوي:** كتالوج موارد وأدوات ومكتبات علم البيانات للتعلم والتطبيق
+- **النجوم والترخيص:** ⭐ 30,406 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة موارد لا أداة تنفيذية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/groups/2178368982486875/permalink/4561729404150809/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 248. Screenshot to Code — `abi/screenshot-to-code`
+- **الرابط:** https://github.com/abi/screenshot-to-code
+- **وش تسوي:** تحويل لقطة شاشة إلى كود نظيف HTML/Tailwind/React/Vue
+- **النجوم والترخيص:** ⭐ 81,754 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يحتاج مفاتيح نماذج بحسب إعداده عادة، يُتحقق عند التجربة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid033Q8bUkURdKaETk3UBujAzmYMCvGRyRcbKfkdSa7LZ7HSdP7KrtmeEkxeg7JbrrWKl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 249. AI Agent Tools — `cporter202/ai-agent-tools`
+- **الرابط:** https://github.com/cporter202/ai-agent-tools
+- **وش تسوي:** مجموعة منسقة من أدوات وموارد الذكاء الاصطناعي للمطورين وصناع المحتوى
+- **النجوم والترخيص:** ⭐ 540 — لا ملف ترخيص في الجذر وجدته وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة منسقة صغيرة، وغياب الترخيص يعني حقوق النشر محفوظة افتراضياً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0LdUTFzobZc2hG5T9y6RE3mEtCekDEEeoLjcuu1KYijsG3YyPnFDePaqmxV9Kt5iol&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
