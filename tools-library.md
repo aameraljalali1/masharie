@@ -1993,3 +1993,284 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 540 — لا ملف ترخيص في الجذر وجدته وقت الفحص، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة منسقة صغيرة، وغياب الترخيص يعني حقوق النشر محفوظة افتراضياً.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0LdUTFzobZc2hG5T9y6RE3mEtCekDEEeoLjcuu1KYijsG3YyPnFDePaqmxV9Kt5iol&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 250. LazyGit — `jesseduffield/lazygit`
+- **الرابط:** https://github.com/jesseduffield/lazygit
+- **وش تسوي:** واجهة طرفية سهلة للتعامل مع Git
+- **النجوم والترخيص:** ⭐ 84,465 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02HyRmztK5UJMikZrNP3Qua7DPkTr9byidUijbNM1XaFR5R3quZD7bmoithz6ZEriQl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 251. Excalidraw — `excalidraw/excalidraw`
+- **الرابط:** https://github.com/excalidraw/excalidraw
+- **وش تسوي:** سبورة افتراضية لرسم مخططات بأسلوب يدوي
+- **النجوم والترخيص:** ⭐ 137,265 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02F4G3jFJsugF3yqg2VusoocpTr8NYPRHuLhdkCzYUfcap3Gk55CBFZFVBVaJfMdvHl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 252. Bruno — `usebruno/bruno`
+- **الرابط:** https://github.com/usebruno/bruno
+- **وش تسوي:** بديل خفيف مفتوح المصدر لاختبار واجهات API بدل Postman
+- **النجوم والترخيص:** ⭐ 48,843 — لا ملف ترخيص وجدته بين الأسماء المفحوصة وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ لم أجد ملف ترخيص بين الأسماء المفحوصة في الجذر وقت الفحص، فلا يُفترض ترخيص مفتوح دون تحقق إضافي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02mWjdmaLyV9HHpkHGxR2DtvnyYHXHuZcn5uxC7QfkCWESJaELjLsba22H7EcUYCuyl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 253. Awesome Self-Hosted — `awesome-selfhosted/awesome-selfhosted`
+- **الرابط:** https://github.com/awesome-selfhosted/awesome-selfhosted
+- **وش تسوي:** قائمة برمجيات حرة للاستضافة الذاتية
+- **النجوم والترخيص:** ⭐ 345,287 — CC-BY-SA-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة موارد لا أداة تنفيذية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0LpfMuoZrApymN74gWUk8DUhx9pAM3kJuyK62zSSKxxyC3pE94CDwCP3x3UQMgaonl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 254. Awesome Python — `vinta/awesome-python`
+- **الرابط:** https://github.com/vinta/awesome-python
+- **وش تسوي:** قائمة مرجعية لأطر ومكتبات بايثون
+- **النجوم والترخيص:** ⭐ 339,422 — CC BY 4.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة موارد لا أداة تنفيذية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0336zd5xdasHzizrUtzkogtNK46EnQTV45WR5d1EfDUQEGszhN1vZ5Q1B14TeqKXFXl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 255. Awesome Public Datasets — `awesomedata/awesome-public-datasets`
+- **الرابط:** https://github.com/awesomedata/awesome-public-datasets
+- **وش تسوي:** قائمة مجموعات بيانات مفتوحة عالية الجودة مصنفة موضوعياً
+- **النجوم والترخيص:** ⭐ 80,860 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة موارد؛ تراخيص البيانات نفسها تختلف بحسب المصدر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02CWHSwkQAXNZfBwzWzaBFC6YVDcSKPLCdyQdXK8bRdccGRiJZmcrMKWW1DDiDamKKl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 256. Awesome Cheatsheets — `LeCoupa/awesome-cheatsheets`
+- **الرابط:** https://github.com/LeCoupa/awesome-cheatsheets
+- **وش تسوي:** أوراق مرجعية سريعة للغات وأدوات برمجية شائعة
+- **النجوم والترخيص:** ⭐ 46,765 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى مرجعي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0Ep4tMErFD4oe3uUEBUUgsUUzYwBZpgUiyv95GxSTknco9GmSdakRkZzcaAcFHMW9l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 257. Docker Compose — `docker/compose`
+- **الرابط:** https://github.com/docker/compose
+- **وش تسوي:** تعريف وتشغيل تطبيقات متعددة الحاويات
+- **النجوم والترخيص:** ⭐ 39,256 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0m3yvC5tkpiTJ6kNvaxhhTpCphWNYKq3yCbmYPsVoDmBA5XBoVMmkxuGPQ7rhJtc4l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 258. Puppeteer — `puppeteer/puppeteer`
+- **الرابط:** https://github.com/puppeteer/puppeteer
+- **وش تسوي:** أتمتة متصفح Chrome/Firefox عبر JavaScript
+- **النجوم والترخيص:** ⭐ 95,962 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أتمتة متصفح؛ تُراجع المواقع المستهدفة وشروطها عند الاستخدام.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid029G7UKuWn4kvG8FtZC1WJtcPpMfy7vNd15nCbZU9uYRAPPEmdZJXZXBAFfGWw17Lpl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 259. Directus — `directus/directus`
+- **الرابط:** https://github.com/directus/directus
+- **وش تسوي:** تحويل قاعدة البيانات إلى باك إند وواجهات API مرنة
+- **النجوم والترخيص:** ⭐ 39,071 — لا ملف ترخيص وجدته بين الأسماء المفحوصة وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ لم أجد ملف ترخيص بين الأسماء المفحوصة في الجذر وقت الفحص، فلا يُفترض ترخيص مفتوح دون تحقق إضافي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02WAtqHebvAZodJhuXe632yFweeWfMg2UYdLimhi8gd8dEudScXmkHx78G1UxKEjHLl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 260. DuckDB — `duckdb/duckdb`
+- **الرابط:** https://github.com/duckdb/duckdb
+- **وش تسوي:** قاعدة بيانات تحليلية مدمجة سريعة
+- **النجوم والترخيص:** ⭐ 43,994 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02DJb9FgQc9v6xhzQneWkYKLUzshy1fbEykcrBc9DyTJi5mFSiBVd6BqLCKL8yoDV8l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 261. KeePassXC — `keepassxreboot/keepassxc`
+- **الرابط:** https://github.com/keepassxreboot/keepassxc
+- **وش تسوي:** مدير كلمات مرور محلي متعدد المنصات
+- **النجوم والترخيص:** ⭐ 30,527 — GPL بحسب ملف COPYING (لم أحدد الإصدار من رأس الملف)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أداة أمنية حساسة؛ تُثبّت من مصدرها الرسمي فقط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02zdc1WW9Co6gg4XZ9Ygx86RiH5FHqVvmrVyfQST7PWVhtBGvpKg4rofUd6ERYn9Sol&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 262. AdGuard Home — `AdguardTeam/AdGuardHome`
+- **الرابط:** https://github.com/AdguardTeam/AdGuardHome
+- **وش تسوي:** حجب إعلانات ومتعقبات على مستوى الشبكة عبر DNS
+- **النجوم والترخيص:** ⭐ 39,243 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يغيّر إعدادات DNS للشبكة؛ يُضبط بحذر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02NsUwoZ6gUsMJ5RP1nV8w4E8KtUKbUFcNwKQjoH7DomLSB7PgZZBcuQkdfukGRSK8l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 263. SearXNG — `searxng/searxng`
+- **الرابط:** https://github.com/searxng/searxng
+- **وش تسوي:** محرك بحث تجميعي حر يحترم الخصوصية
+- **النجوم والترخيص:** ⭐ 40,445 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02ML9afmj35PofhQU3Rshk9b8GpG6CSpFSUJqarmbcKdvyFnePQac34UJip2ZPr85Rl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 264. RustDesk — `rustdesk/rustdesk`
+- **الرابط:** https://github.com/rustdesk/rustdesk
+- **وش تسوي:** تحكم عن بُعد بسطح المكتب مفتوح المصدر
+- **النجوم والترخيص:** ⭐ 134,667 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تحكم عن بُعد؛ صلاحياته واسعة وتُضبط بحذر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02C9XkjMtBRGhRWRwcyGHjRtK2GNURX7MWhuoMrpeW4hbZjGbpvmqTYSbjJWWwZBEXl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 265. ShareX — `ShareX/ShareX`
+- **الرابط:** https://github.com/ShareX/ShareX
+- **وش تسوي:** التقاط وتسجيل شاشة ومشاركة ملفات على ويندوز
+- **النجوم والترخيص:** ⭐ 42,108 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ لويندوز أساساً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02MVYM2SGkkrKUDjm1a4UCez4gCoUQE42q4mixZSWmwVMMUFwaqoeqUSuDfg3cyxtDl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 266. PowerToys — `microsoft/PowerToys`
+- **الرابط:** https://github.com/microsoft/PowerToys
+- **وش تسوي:** مجموعة أدوات إنتاجية رسمية لويندوز
+- **النجوم والترخيص:** ⭐ 142,105 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ رسمي من مايكروسوفت.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0rfyHpQJK8TeTwhU6z49xpg8utVYFRq3mhzexaxyhq1N9iLc2bQzeHAATUsB3KdSsl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 267. Ventoy — `ventoy/Ventoy`
+- **الرابط:** https://github.com/ventoy/Ventoy
+- **وش تسوي:** إنشاء فلاشة إقلاع متعددة الأنظمة بنسخ ISO فقط
+- **النجوم والترخيص:** ⭐ 81,776 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يمسح محتوى الفلاشة عند التهيئة؛ انتبه قبل الاستخدام.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0nwWyyBhCnDPx2D3zDrX31paib1rayFhedPGMa3mJgVAoj8FauSsMjY3WSD7aFA5Xl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 268. Tesseract OCR — `tesseract-ocr/tesseract`
+- **الرابط:** https://github.com/tesseract-ocr/tesseract
+- **وش تسوي:** محرك تعرف ضوئي على النصوص OCR
+- **النجوم والترخيص:** ⭐ 77,890 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02TwhVRtkXuWYCqMfhoCrkSiJRbMokFByhyyBioyh8Y4fi155CSbr2DsPVrZZUBcY6l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 269. ActivityWatch — `ActivityWatch/activitywatch`
+- **الرابط:** https://github.com/ActivityWatch/activitywatch
+- **وش تسوي:** تتبع تلقائي لاستخدام الوقت على الجهاز
+- **النجوم والترخيص:** ⭐ 20,025 — MPL-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يجمع بيانات نشاط محلية؛ تُراجع إعدادات الخصوصية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0YdCBwY5pECM73VrQ7KxozpSZuYMzFhsdbHut1wst7UMxY7iJ81sFpE8RRAj239mEl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 270. Twenty CRM — `twentyhq/twenty`
+- **الرابط:** https://github.com/twentyhq/twenty
+- **وش تسوي:** نظام CRM مفتوح المصدر بديل Salesforce
+- **النجوم والترخيص:** ⭐ 62,153 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid06g4Qh8gobYA2c2GoR353ZMUmq4aWScnDWoW8y4DdZN8c2djffhgFDzySrvbJL5Wrl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 271. Godot Engine — `godotengine/godot`
+- **الرابط:** https://github.com/godotengine/godot
+- **وش تسوي:** محرك ألعاب ثنائي وثلاثي الأبعاد متعدد المنصات
+- **النجوم والترخيص:** ⭐ 121,938 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02QNrJ3gtPBCHkDxBwfV3nxTQ3Y2sqZNyRRyLpeX6DdKV8TVthweFQb52Yx2nvyfiNl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 272. Soundcraft — `storytold/soundcraft`
+- **الرابط:** https://github.com/storytold/soundcraft
+- **وش تسوي:** محطة عمل صوتية DAW مفتوحة المصدر بـ Rust للتسجيل والمكساج
+- **النجوم والترخيص:** ⭐ 4,765 — لا ملف ترخيص وجدته بين الأسماء المفحوصة وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ لم أجد ملف ترخيص بين الأسماء المفحوصة في الجذر وقت الفحص، فلا يُفترض ترخيص مفتوح دون تحقق إضافي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02uAsyhyXQ6U1Wz6GYW19DHy1fTgEzssPdUnJHr5VGnFgDLBwzKpZeygx5y3rLh4ywl — لم تُثبّت ولم تُجرّب بعد.
+
+## 273. ViralForge — `fendouai/ViralForge`
+- **الرابط:** https://github.com/fendouai/ViralForge
+- **وش تسوي:** استوديو وكلاء لصنع فيديوهات قصيرة فيروسية واستنساخ بنيتها
+- **النجوم والترخيص:** ⭐ 581 — Apache-2.0، آخر تحديث 2026-12-10
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ادعاء «فيروسية» من المنشور لا ضمان نتائج.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02RVH4wVwoUu7QWmPYp85Ja6E2TmkM72Cv7Yz4gpWWp3hj59nHQCiBU22cGQKB8x1fl — لم تُثبّت ولم تُجرّب بعد.
+
+## 274. OpenGame — `nexu-io/opengame`
+- **الرابط:** https://github.com/nexu-io/opengame
+- **وش تسوي:** استوديو ألعاب ذكاء اصطناعي مفتوح المصدر متكامل
+- **النجوم والترخيص:** ⭐ 6,701 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02sdE78cYCu1AuVyws8NUdJ5EbmHkPw6VkT9g8aWvvkcz35gA41Cihi6x58dZB6mZPl — لم تُثبّت ولم تُجرّب بعد.
+
+## 275. Anti-Algorithm — `mankidev/antialgorithm`
+- **الرابط:** https://github.com/mankidev/antialgorithm
+- **وش تسوي:** زيادة تنوع التصاميم البصرية وكسر تشابه مخرجات الذكاء الاصطناعي
+- **النجوم والترخيص:** ⭐ 1,347 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0Br45AZzJ5MUpS5vM4dRUgmJgzLrhijZRY6SRgTTMZCYwhCdMcAroNsZyNEqLPBbJl — لم تُثبّت ولم تُجرّب بعد.
+
+## 276. 100x Engineer Skill — `DeadInternetStudios/100x-engineer-skill`
+- **الرابط:** https://github.com/DeadInternetStudios/100x-engineer-skill
+- **وش تسوي:** مهارة برمجة وكلاء لإنتاج كود موثّق جاهز للإنتاج
+- **النجوم والترخيص:** ⭐ 6,165 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ حالة beta بحسب المنشور؛ ادعاءات الجودة من المنشور.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid035nce6t1d5Ls5MuEgQWPAa4TpyviANvPGXJ3bY7K5BVnTuKit3fiHMB4kKZgSDWHTl — لم تُثبّت ولم تُجرّب بعد.
+
+## 277. Auto Ontology MCP — `gogoymh/auto-ontology-mcp`
+- **الرابط:** https://github.com/gogoymh/auto-ontology-mcp
+- **وش تسوي:** طبقة دلالية MCP يبنيها المساعد ويستعلم بها قواعد البيانات
+- **النجوم والترخيص:** ⭐ 586 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يربط المساعد بقواعد بيانات؛ صلاحيات القراءة تُضبط بحذر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid05zjUzy8fC72Sca6Q9XPsnnnBLsQojmAWohR3qqEZepfR5pVR4uN2F1diXC7cRo8Fl — لم تُثبّت ولم تُجرّب بعد.
+
+## 278. SleepyToken — `erkamyaman/sleepytoken`
+- **الرابط:** https://github.com/erkamyaman/sleepytoken
+- **وش تسوي:** تشغيل وكلاء البرمجة ليلاً بالحصة غير المستخدمة
+- **النجوم والترخيص:** ⭐ 831 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يعمل دون إشراف؛ تُراجع حدود الحصة والصلاحيات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02aV6NzFnHYLxNhfMfCS6gCwJfqgAG7s3A3bES9fVHpfzTKBBj5duQL2yjv12yivyWl — لم تُثبّت ولم تُجرّب بعد.
+
+## 279. SimCraft — `dotslashsimran/simcraft`
+- **الرابط:** https://github.com/dotslashsimran/simcraft
+- **وش تسوي:** 24 مهارة Claude Code مبنية من مشاريع حقيقية
+- **النجوم والترخيص:** ⭐ 675 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid07vg3owNkcSznorgYZRLTp67uFwS5Y76spLpu46ZBeeDiS2se1B3ZdCXq1dxmYKgVl — لم تُثبّت ولم تُجرّب بعد.
+
+## 280. Open Robotics Plugin — `eust-w/open-robotics-plugin`
+- **الرابط:** https://github.com/eust-w/open-robotics-plugin
+- **وش تسوي:** حزمة مهارات روبوتات لوكلاء البرمجة مع محاكاة MuJoCo
+- **النجوم والترخيص:** ⭐ 323 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02JA24xNKiKw1v9xw25dZUHFu8g6x36aodgvK4CWAURVWiVZgdAJ6oMaL3EUe3TmTol — لم تُثبّت ولم تُجرّب بعد.
+
+## 281. Research Sources — `SamuelZ12/research-sources`
+- **الرابط:** https://github.com/SamuelZ12/research-sources
+- **وش تسوي:** أداة سطر أوامر لقراءة مواقع يغطيها البحث ضعيفاً مثل X وReddit وYouTube
+- **النجوم والترخيص:** ⭐ 799 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُحترم شروط المنصات عند جلب المحتوى.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0A465M3KTJeG4qSMULSiVoWkMVjB81gkTVjFAtzxyBNDwATAyJcs7z6SHbyAw43svl — لم تُثبّت ولم تُجرّب بعد.
+
+## 282. Skill Distill — `sybil-solutions/skill-distill`
+- **الرابط:** https://github.com/sybil-solutions/skill-distill
+- **وش تسوي:** تقطير مهارة من نموذج معلّم وتدريب نموذج أصغر عليها
+- **النجوم والترخيص:** ⭐ 1,437 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02wGSGsAMjKxuTTnQE1yud8DJfLBzSVeYSFjd4n1WaQB6UdNcgdfsjndcX3hAwHwcvl — لم تُثبّت ولم تُجرّب بعد.
+
+## 283. Reanimate — `NiazMorshed2007/reanimate`
+- **الرابط:** https://github.com/NiazMorshed2007/reanimate
+- **وش تسوي:** مهارة هندسة عكسية للحركات من المواقع والتسجيلات وبناؤها من جديد
+- **النجوم والترخيص:** ⭐ 3,758 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُحترم حقوق التصاميم الأصلية عند إعادة البناء.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0JvaKzsKKVfHvKKBLn48H2KrtQjs4X6WpUbGECxxGQ24PnmrM6sxFZfWsXXL3fgHpl — لم تُثبّت ولم تُجرّب بعد.
+
+## 284. Awesome OSINT Arsenal — `rawfilejson/awesome-osint-arsenal`
+- **الرابط:** https://github.com/rawfilejson/awesome-osint-arsenal
+- **وش تسوي:** ترسانة أدوات OSINT مفتوحة المصدر مع سكربت تثبيت
+- **النجوم والترخيص:** ⭐ 4,615 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أدوات OSINT؛ تُستخدم بحدود القانون والخصوصية، ورابط الوصف الأصلي كان خاطئاً بحسب التعليقات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02J65DozBjzoBkXjbhTVW51bjwzcB7TiTHvhX6VKLoCMDmzfuqq8rJKEtdUp9Nvv78l — لم تُثبّت ولم تُجرّب بعد.
+
+## 285. Awesome Architecture — `study8677/awesome-architecture`
+- **الرابط:** https://github.com/study8677/awesome-architecture
+- **وش تسوي:** قائمة ودليل لتعلم المعمارية البرمجية والتفكير كمهندس معماري
+- **النجوم والترخيص:** ⭐ 2,611 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى تعليمي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid023X1fCGeBsEK56bfPZfPTbC9nf3xiQgpZ24qJBcsKY2nCWB9PMLAi9btHbzaNEZ1al&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 286. OpenDataLoader PDF — `opendataloader-project/opendataloader-pdf`
+- **الرابط:** https://github.com/opendataloader-project/opendataloader-pdf
+- **وش تسوي:** أداة مفتوحة المصدر لتحليل PDF وتحويله لبيانات جاهزة للذكاء الاصطناعي
+- **النجوم والترخيص:** ⭐ 30,446 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/reel/1656388418795008/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 287. CasaOS — `IceWhaleTech/CasaOS`
+- **الرابط:** https://github.com/IceWhaleTech/CasaOS
+- **وش تسوي:** نظام بسيط لإدارة خادم منزلي وتطبيقاته
+- **النجوم والترخيص:** ⭐ 37,844 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02em14G1wzTm1VBceQRX7BGmbEXb4HXqFZGi6FAnkAcjPHxruEzi33YMrZgDg41r6al&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 288. DevOps Exercises — `bregman-arie/devops-exercises`
+- **الرابط:** https://github.com/bregman-arie/devops-exercises
+- **وش تسوي:** تمارين وأسئلة تعلم DevOps
+- **النجوم والترخيص:** ⭐ 87,136 — Creative Commons بحسب ملف LICENSE (لم أحدد النوع من رأس الملف)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى تعليمي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0j6HnLkpMzkrhNrjC3UTAXzLUwjrT4nBf6XCWvSVaav48HUYeTyesVFaDjWexcrEsl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 289. ML for Beginners — `microsoft/ML-For-Beginners`
+- **الرابط:** https://github.com/microsoft/ML-For-Beginners
+- **وش تسوي:** منهج تعلم آلة للمبتدئين من مايكروسوفت
+- **النجوم والترخيص:** ⭐ 92,746 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى تعليمي رسمي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0pTYSFUZxQXgexdpF7NZHfLLkgc6UUMWMhP3ixLPCuJSYm8VcSz1Afr5untvaSG6tl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
