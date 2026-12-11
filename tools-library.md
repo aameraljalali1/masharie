@@ -1573,3 +1573,143 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 3,371 — Apache-2.0 — Go، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تحكم بالهاتف فلا يُربط بجهازك الأساسي أو حساباتك دون مراجعة وعزل.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0uu3BYqbAv1oJWaAVEFoscfPrAyNyF4Grmuv3DvupaK3PDJeawjZPuQm15CuuvZgvl — لم تُثبّت ولم تُجرّب بعد.
+
+## 190. vLLM — `vllm-project/vllm`
+- **الرابط:** https://github.com/vllm-project/vllm
+- **وش تسوي:** محرك استدلال وخدمة لنماذج اللغة الكبيرة عالي الإنتاجية وكفؤ في الذاكرة.
+- **النجوم والترخيص:** ⭐ 98,671 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط في GitHub؛ يحتاج عتاد خوادم/GPU قوياً للاستفادة الفعلية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02EF5vi3fFFHMp3myDCQwGwVdzp8y9gy2nrTw5WWaPpdPZsB6borusyJebN7AVPYJEl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 191. Playwright — `microsoft/playwright`
+- **الرابط:** https://github.com/microsoft/playwright
+- **وش تسوي:** إطار اختبار وأتمتة ويب من Microsoft يعمل مع Chromium وFirefox وWebKit عبر API واحد.
+- **النجوم والترخيص:** ⭐ 102,331 — Apache-2.0 — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أتمتة متصفح فلا تُشغّل على حسابات حقيقية دون مراجعة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0pqnEKgjgjFdXsUndjkV1kQfnvWyr9fHhkpEdBz4M3nPddaYbjsEv4DqzfR6Vfonl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 192. Supabase — `supabase/supabase`
+- **الرابط:** https://github.com/supabase/supabase
+- **وش تسوي:** منصة تطوير Postgres لبناء تطبيقات الويب والجوال والذكاء الاصطناعي (قاعدة بيانات ومصادقة وتخزين).
+- **النجوم والترخيص:** ⭐ 115,979 — Apache-2.0 — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ الاستضافة الذاتية تحتاج خادماً وإدارة نسخ احتياطي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0k91bBST4An1agr28WfhouDr8fD7HstuYLabcZiKdZJcodMwSZGJHaujfNE1xWUHXl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 193. Remotion — `remotion-dev/remotion`
+- **الرابط:** https://github.com/remotion-dev/remotion
+- **وش تسوي:** صناعة الفيديو برمجياً باستخدام React.
+- **النجوم والترخيص:** ⭐ 78,980 — ترخيص Remotion مخصص (ليس MIT) — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ترخيصه مخصص فتُراجع شروط الاستخدام التجاري قبل الاعتماد عليه.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid023DSKqS99YyYdbiwFzx8qwvVC9n6k9cGB52kTsxV1ju9f8J8aqLj3KVUBYbNYPSmfl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 194. Hoppscotch — `hoppscotch/hoppscotch`
+- **الرابط:** https://github.com/hoppscotch/hoppscotch
+- **وش تسوي:** منظومة تطوير API مفتوحة المصدر (ويب/سطح مكتب/CLI)، بديل Postman وInsomnia.
+- **النجوم والترخيص:** ⭐ 81,097 — MIT — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0fyYoYHHkuFJem2nNKDv1yXu49wZDJYhGhqBnYbjUdALJaaCc5L4hqoEKHCM4CciRl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 195. TruffleHog — `trufflesecurity/trufflehog`
+- **الرابط:** https://github.com/trufflesecurity/trufflehog
+- **وش تسوي:** أداة للعثور على بيانات الاعتماد المسرّبة في الكود والتحقق منها وتحليلها.
+- **النجوم والترخيص:** ⭐ 30,009 — AGPL-3.0 — Go، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مفيد لفحص مستودعاتنا قبل النشر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid031LtMeM57ZA1TMisQGmBk6kmHQUWh67umP9i87wRn2SPMeukiopR2iY1z22tfuxgbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 196. Immich — `immich-app/immich`
+- **الرابط:** https://github.com/immich-app/immich
+- **وش تسوي:** حل إدارة صور وفيديو ذاتي الاستضافة عالي الأداء، بديل سحابي لصورك على خادمك.
+- **النجوم والترخيص:** ⭐ 121,287 — AGPL-3.0 — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يحتاج خادماً ونسخاً احتياطياً قبل نقل صور حقيقية إليه.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0fFB7aQp6rXXiebenZ4LLkNuKhGAorAuSa1iqiEcEEUcgkGKVn6D7cnR1FTsVgViYl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 197. awesome-claude-skills — `ComposioHQ/awesome-claude-skills`
+- **الرابط:** https://github.com/ComposioHQ/awesome-claude-skills
+- **وش تسوي:** قائمة مختارة لمهارات Claude وموارد وأدوات تخصيص سير عمل Claude AI.
+- **النجوم والترخيص:** ⭐ 81,454 — لا ملف ترخيص في الجذر وجدته وقت الفحص — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ غياب الترخيص يعني حقوق النشر محفوظة افتراضياً، وتُراجع أي مهارة قبل تفعيلها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0385Jwzi3uH7nc9vbVQJQU2Fr5tdBrvUT91Zqe5crnA6gE4W9EtYCy6nodLJxBXD55l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 198. awesome-llm-apps — `Shubhamsaboo/awesome-llm-apps`
+- **الرابط:** https://github.com/Shubhamsaboo/awesome-llm-apps
+- **وش تسوي:** أكثر من 100 وكيل ذكاء اصطناعي ومهارات وكلاء وتطبيقات RAG مجانية ومفتوحة المصدر.
+- **النجوم والترخيص:** ⭐ 147,642 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة/أمثلة فتُراجع كل تطبيق قبل تشغيله.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid024uWXLNTAav55TaFEGnB1a39xtcUm6uRNAyJoY5SBvsunLUH8bCg8svNytv3Ccqb3l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 199. impeccable — `pbakaus/impeccable`
+- **الرابط:** https://github.com/pbakaus/impeccable
+- **وش تسوي:** يعطي وكيل البرمجة مفردات تصميم أدق ويكشف مظاهر «AI slop» قبل إطلاق الواجهة.
+- **النجوم والترخيص:** ⭐ 125,367 — Apache-2.0 — Rust، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0sahjjo2mb6X9fpXeop6gWGZb99BYhGnwvkQwTsuE2VHQ7bKF67JfqLvKEGYT2wGbl — لم تُثبّت ولم تُجرّب بعد.
+
+## 200. LibreChat — `danny-avila/LibreChat`
+- **الرابط:** https://github.com/danny-avila/LibreChat
+- **وش تسوي:** واجهة محادثة مفتوحة المصدر شبيهة بـChatGPT تدعم نماذج وواجهات API متعددة.
+- **النجوم والترخيص:** النجوم لم تظهر في بحث GitHub وقت الفحص — MIT (من ملف LICENSE)
+- **فحص مساعد (2026-12-11):** ✅ موجود (README وLICENSE قُرئا من GitHub)؛ بحث المستودعات لم يُظهره فلم أخمّن نجومه.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0w1FSHeyeQDQoig4c3iDSxnNDmx4zzSpu3vGTjnmXQMc1MnXvebRY2fNM5iaR95AXl — لم تُثبّت ولم تُجرّب بعد.
+
+## 201. Portable-AI-USB — `techjarves/Portable-AI-USB`
+- **الرابط:** https://github.com/techjarves/Portable-AI-USB
+- **وش تسوي:** يشغّل نماذج ذكاء اصطناعي محلية من ذاكرة USB دون اتصال (Ollama وLlama وAnythingLLM).
+- **النجوم والترخيص:** ⭐ 2,289 — MIT — Shell، آخر تحديث 2026-12-10
+- **فحص مساعد (2026-12-11):** ⚠️ موجود لكنه مؤرشف (archived) في GitHub، فلا تحديثات متوقعة؛ يُراجع قبل أي استخدام.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0Dw34ga7arGNMSfq6ah968BFLnXukfGp3ikCaG2G8LYj2TYgYtJzuvMqhUWjTiuBVl — لم تُثبّت ولم تُجرّب بعد.
+
+## 202. video-explainer — `petergyang/video-explainer`
+- **الرابط:** https://github.com/petergyang/video-explainer
+- **وش تسوي:** يحوّل موضوعاً أو مستنداً أو قاعدة كود أو رابطاً إلى فيديو شرحي قصير بصور وتعليق وترجمة عبر وكلاء ذكاء اصطناعي.
+- **النجوم والترخيص:** ⭐ 841 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مشروع صغير جديد فيُراجع قبل الاعتماد.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02pNjKr3WJNThVbiQowwtF7caFXBHqD9iTQZ8gd5UBNXneki3NjBBuf4rcFjtEqf4bl — لم تُثبّت ولم تُجرّب بعد.
+
+## 203. PeakCut — `haziqahmedqasmi/PeakCut`
+- **الرابط:** https://github.com/haziqahmedqasmi/PeakCut
+- **وش تسوي:** يحوّل الفيديوهات الطويلة والبثوث إلى مقاطع عمودية مترجمة جاهزة للنشر، مع اختيار اللحظات بالذكاء الاصطناعي.
+- **النجوم والترخيص:** ⭐ 2,306 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02HohSUsvxVmEN7R9ZZv1GmYm6R5fM5n5D8RZoaYnLBeK7V5oG2J6zCxk5MSYaGkJal — لم تُثبّت ولم تُجرّب بعد.
+
+## 204. headroom — `chopratejas/headroom`
+- **الرابط:** https://github.com/chopratejas/headroom
+- **وش تسوي:** يضغط مخرجات الأدوات والسجلات والملفات ومقاطع RAG قبل وصولها إلى النموذج لتقليل استهلاك التوكنات.
+- **النجوم والترخيص:** النجوم لم تظهر في بحث GitHub وقت الفحص — Apache-2.0 (من ملف LICENSE)
+- **فحص مساعد (2026-12-11):** ✅ موجود (README وLICENSE قُرئا من GitHub)؛ بحث المستودعات لم يُظهره فلم أخمّن نجومه.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02AHWQLbqtWk7rZKeNxHXcmMGqC81CSB9kTdevohxaCM3WHTSTEp76LrDHypp3Zfw4l — لم تُثبّت ولم تُجرّب بعد.
+
+## 205. codex-with-chatgpt — `XiaoDuoYa/codex-with-chatgpt`
+- **الرابط:** https://github.com/XiaoDuoYa/codex-with-chatgpt
+- **وش تسوي:** استخدام ChatGPT كعقل تخطيط مع بقاء Codex هو المنفّذ.
+- **النجوم والترخيص:** ⭐ 7,771 — MIT — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يربط حسابين/أداتين فتُراجع الصلاحيات والشروط قبل الاستخدام.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0j1NGqqqq4mSwyVbfkmjnnkGYWy9JqtnbAiiN94937bcfS6ZicQUxXRz9NjA5AMqgl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 206. andrej-karpathy-skills — `multica-ai/andrej-karpathy-skills`
+- **الرابط:** https://github.com/multica-ai/andrej-karpathy-skills
+- **وش تسوي:** ملف CLAUDE.md واحد لتحسين سلوك Claude Code مستمد من ملاحظات Andrej Karpathy على أخطاء البرمجة بالنماذج.
+- **النجوم والترخيص:** ⭐ 240,062 — لا ملف ترخيص في الجذر وجدته وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ غياب الترخيص يعني حقوق النشر محفوظة افتراضياً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid02FksXLKTrWirNfjDE5QCJ1RKvJbY7NcXqT4MsaMNd6tiwFSzohiNCMmVJDCT2yb5sl — لم تُثبّت ولم تُجرّب بعد.
+
+## 207. skills (emilkowalski) — `emilkowalski/skills`
+- **الرابط:** https://github.com/emilkowalski/skills
+- **وش تسوي:** مهارات لمهندسي التصميم والمصممين لوكلاء البرمجة.
+- **النجوم والترخيص:** ⭐ 64,707 — MIT — Markdown، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُراجع أي مهارة قبل تفعيلها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0itouDdF3Ss4YGgNs5AfYFPuLMt4jQM7mk9Jn5TeDHfdoRcnCBzvDUL9HoWb7jiMql&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 208. social-media-skills — `charlie947/social-media-skills`
+- **الرابط:** https://github.com/charlie947/social-media-skills
+- **وش تسوي:** مهارات تحوّل الذكاء الاصطناعي إلى فريق سوشيال ميديا كامل حسب المنشور.
+- **النجوم والترخيص:** ⭐ 4,922 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ظهر أيضاً عند The World of Data فأُضيف مرة واحدة، وتُراجع المهارات قبل تفعيلها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil: https://www.facebook.com/IbrahiimKhallil/posts/pfbid02nxbMDxpJNFGSWtX4y6KB4utr7XLzbY4yTLUzdxwqZskPpBoWLJEbZQLXFLdJTy9Sl — لم تُثبّت ولم تُجرّب بعد.
+
+## 209. OpenMausBot — `milind-soni/OpenMausBot`
+- **الرابط:** https://github.com/milind-soni/OpenMausBot
+- **وش تسوي:** بديل مفتوح المصدر لـGrok Bot مع آلة افتراضية تعمل عليها البوتات.
+- **النجوم والترخيص:** ⭐ 31,893 — Apache-2.0 — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكيل بآلة افتراضية فلا يُمنح حسابات دون عزل ومراجعة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0cvwcBUv6pVy4jcqJGu8zMwQyHgo8QaP59pfrLPCBvfD8S56LZ4kNFsWeH83inoX2l — لم تُثبّت ولم تُجرّب بعد.
