@@ -1145,3 +1145,151 @@
 - **الحالة عندنا:** 📌 محفوظة للمعلومة بطلب عامر (2026-12-10) — بدون رابط تحميل.
 
 _آخر تحديث: الخميس 10 ديسمبر 2026_
+
+## 129. DeepTutor — `HKUDS/DeepTutor`
+- **الرابط:** https://github.com/HKUDS/DeepTutor
+- **وش تسوي:** مدرّس ذكاء اصطناعي شخصي مفتوح المصدر للتعلم المستمر، بوكلاء وبحث وتعلم تفاعلي.
+- **النجوم والترخيص:** ⭐ 66,936 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً في GitHub؛ يحتاج مفتاح API خارجي للتشغيل الفعلي، وفيه 407 قضايا مفتوحة وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0tbEca5AxoBY7uHFRYyFx3mwFQsFyphQJnaJShj1yTrTco4mcVWqgspntqp8Co1nel — لم تُثبّت ولم تُجرّب بعد.
+
+## 130. awesome-opus5-5-videos — `yihui-dev/awesome-opus5-5-videos`
+- **الرابط:** https://github.com/yihui-dev/awesome-opus5-5-videos
+- **وش تسوي:** مجموعة متنامية من فيديوهات مصنوعة بـClaude Opus 5.5 مع البرومبتات المستخدمة، للمقارنة وإعادة الصنع.
+- **النجوم والترخيص:** ⭐ 17,569 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة/معرض إلهام أكثر منها أداة قابلة للتشغيل، وقيمتها في البرومبتات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0MwByUnjGQZeidWnSmg6mRbDueZ3Ubx6oh7wYmb6zrqjuVXgjGM9EYTAsT3gHsyHol — لم تُثبّت ولم تُجرّب بعد.
+
+## 131. headcount — `cbrock84/headcount`
+- **الرابط:** https://github.com/cbrock84/headcount
+- **وش تسوي:** هيكل «شركة» لوكلاء ذكاء اصطناعي: أقسام ومهارات قابلة للتثبيت منفردة، يعمل في Claude Code وChatGPT.
+- **النجوم والترخيص:** ⭐ 2,627 — MIT — Markdown، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط لكنه حديث (أُنشئ 2026-08-28)؛ يلزم تجربة مهارة واحدة قبل اعتماده، والتعليقات تشير لحاجة API.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0iR4ftrastWuBK34ZZ3SU1Ef1Ntvw7kKBKDRD2ttGeFJvF9o4K3hAAcLz1MDgdaaUl — لم تُثبّت ولم تُجرّب بعد.
+
+## 132. 30-powerful-llms — `Moh4696/30-powerful-llms`
+- **الرابط:** https://github.com/Moh4696/30-powerful-llms
+- **وش تسوي:** دليل عملي لـ30 نموذج لغة: 20 عائلة مفتوحة الأوزان للاستضافة الذاتية و10 منصات مجانية، مع متطلبات RAM وخطوات تثبيت.
+- **النجوم والترخيص:** ⭐ 39 — لا ترخيص ظاهر، آخر تحديث 2026-10-27
+- **فحص مساعد (2026-12-11):** ⚠️ موجود لكنه صغير وقليل النجوم وبلا ملف ترخيص ظاهر؛ يُعامل كمرجع قراءة لا كأداة، ويُتحقق من حداثة معلوماته قبل أي توصية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/1297464435802747/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 133. build-your-own-x — `codecrafters-io/build-your-own-x`
+- **الرابط:** https://github.com/codecrafters-io/build-your-own-x
+- **وش تسوي:** تعلّم البرمجة بإعادة بناء تقنيات حقيقية من الصفر، مثل قاعدة بيانات ونظام تشغيل وبوت وبلوكتشين.
+- **النجوم والترخيص:** ⭐ 568,700 — Markdown، آخر تحديث 2026-12-11، الترخيص غير مؤكد
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً ومرجع تعليمي راسخ؛ قائمة روابط/دروس لا أداة تشغيل، ولا ملف LICENSE في الجذر وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid037NTKWUHp3FgRJ3R4spyqw6pY5zioNiMhEhEqH7xgVambWksTDVETtkLorV7tDiqhl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 134. freeCodeCamp — `freeCodeCamp/freeCodeCamp`
+- **الرابط:** https://github.com/freeCodeCamp/freeCodeCamp
+- **وش تسوي:** كود ومنهج freeCodeCamp.org المفتوح لتعلم الرياضيات والبرمجة وعلوم الحاسب مجاناً.
+- **النجوم والترخيص:** ⭐ 460,184 — TypeScript، آخر تحديث 2026-12-11، الترخيص غير مؤكد
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط ومن أكبر مستودعات التعليم؛ لا ملف LICENSE في الجذر وقت الفحص فالترخيص غير مؤكد بهذا الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02wgMGDLfoipidQ8Ya2qGZUVuzGTV8AVk5W1pVZkcdCDSSoLFCv8Ncxb2hX4wDhb6Tl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 135. system-design-academy — `systemdesign42/system-design-academy`
+- **الرابط:** https://github.com/systemdesign42/system-design-academy
+- **وش تسوي:** مواد تصميم أنظمة وهندسة ذكاء اصطناعي موجهة للمقابلات والتعلم.
+- **النجوم والترخيص:** ⭐ 30,036 — آخر تحديث 2026-12-11، الترخيص غير مؤكد
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وصفه يروّج لنشرة بريدية، فيُفحص محتوى README لمعرفة نسبة المحتوى المجاني فعلياً. الترخيص لم يُؤكد بسبب حد معدل GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02djo8rKZADVbDmu5nkeVcTvGVwsNubKQEYwdPitC7H4igS9Gguv4BFtSxesQcUr5Yl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 136. public-apis — `public-apis/public-apis`
+- **الرابط:** https://github.com/public-apis/public-apis
+- **وش تسوي:** قائمة جماعية ضخمة لواجهات API مجانية مصنفة بالمجالات لبناء مشاريع ولوحات وبوتات.
+- **النجوم والترخيص:** ⭐ 504,319 — آخر تحديث 2026-12-11، الترخيص غير مؤكد
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً؛ قائمة مرجعية وبعض واجهاتها قد تتغير شروطها. الترخيص لم يُؤكد بسبب حد معدل GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/groups/885299999013107/permalink/1938547827021647/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 137. tutti — `tutti-os/tutti`
+- **الرابط:** https://github.com/tutti-os/tutti
+- **وش تسوي:** مساحة عمل محلية تجمع الإنسان ووكلاء ذكاء اصطناعي متعددين للبناء المشترك بسياق مشترك.
+- **النجوم والترخيص:** ⭐ 3,999 — Apache-2.0 — TypeScript، آخر دفع 2026-11-24
+- **فحص مساعد (2026-12-11):** ✅ موجود؛ مشروع حديث (أُنشئ 2026-06) ونجومه تنمو لكنه غير ناضج بعد، وفيه 196 قضية مفتوحة وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid02zsZmfUfTzytJPPkmJ2Px7SjcJqQ4pFrKcBVqfGYmgNq3VsFHi1vEZQ4vF5WMmkpil — لم تُثبّت ولم تُجرّب بعد.
+
+## 138. OB1 — `NateBJones-Projects/OB1`
+- **الرابط:** https://github.com/NateBJones-Projects/OB1
+- **وش تسوي:** «دماغ مفتوح» شخصي: قاعدة بيانات واحدة وبوابة ذكاء واحدة وقناة محادثة واحدة تتصل بها أدوات الذكاء، طبقة ذاكرة ومعرفة شخصية للوكلاء.
+- **النجوم والترخيص:** ⭐ 4,806 — TypeScript، الترخيص غير محسوم، آخر دفع 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ الترخيص NOASSERTION غير محسوم آلياً، فيلزم فحص ملف الترخيص يدوياً وتقييم كلفة الاستضافة الذاتية قبل أي تجربة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid02L96cqfTZXshvQNha5p95dHa8HAVmw4ZBtKCDebEaohbsaaqnCVPwtnxr6kBRtn2sl — لم تُثبّت ولم تُجرّب بعد.
+
+## 139. video-use — `browser-use/video-use`
+- **الرابط:** https://github.com/browser-use/video-use
+- **وش تسوي:** تحرير فيديو بواسطة وكلاء برمجة: تصف التعديل نصياً والوكيل ينفّذه على الملف.
+- **النجوم والترخيص:** ⭐ 32,232 — MIT — Python، آخر دفع 2026-10-08
+- **فحص مساعد (2026-12-11):** ✅ موجود، نجوم عالية وترخيص واضح؛ مناسب لتجربة سريعة على مقطع قصير لقياس الجودة العربية قبل أي اعتماد.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid0nXUSudZtuypBZ5GjyX5Bcuz7ry1WLYMR3Av1FmDbeVVbVYz1ikjNAVxe3EZfWd6il — لم تُثبّت ولم تُجرّب بعد.
+
+## 140. elysia — `elysiajs/elysia`
+- **الرابط:** https://github.com/elysiajs/elysia
+- **وش تسوي:** إطار خوادم ويب سريع لـBun وTypeScript لبناء واجهات API.
+- **النجوم والترخيص:** ⭐ 19,558 — MIT — TypeScript، آخر دفع 2026-12-10
+- **فحص مساعد (2026-12-11):** ✅ موجود وناضج ونشط؛ قيمته مشروطة ببناء خدمة ويب بـBun.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid0XnM9fs13nsky1QpL8rxZQ3MDYDoLDRoZXaZYVeqAaL5gMdxSbgAkqB9gmLatcmecl — لم تُثبّت ولم تُجرّب بعد.
+
+## 141. awesome-for-beginners — `MunGell/awesome-for-beginners`
+- **الرابط:** https://github.com/MunGell/awesome-for-beginners
+- **وش تسوي:** قائمة مشاريع مفتوحة المصدر مناسبة للمبتدئين للمساهمة الأولى، مصنفة حسب اللغة والمجال.
+- **النجوم والترخيص:** ⭐ 92,329 — لا ترخيص مُعلن، آخر دفع 2026-11-24
+- **فحص مساعد (2026-12-11):** ✅ موجود؛ مرجع اكتشاف لا أداة تُثبَّت، ولا ترخيص مُعلن في GitHub وقت الفحص.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02VFGd9xq592GzrCaFVXHUkhEJo1j57wF4xU4zXnbM791JgYq3RUn8WuTU34AEM1gxl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 142. Obtainium — `ImranR98/Obtainium`
+- **الرابط:** https://github.com/ImranR98/Obtainium
+- **وش تسوي:** تطبيق أندرويد يجلب تحديثات التطبيقات مباشرة من مصادرها مثل GitHub دون متجر وسيط أو إعلانات.
+- **النجوم والترخيص:** ⭐ 22,499 — GPL-3.0 — Dart، آخر دفع 2026-11-23
+- **فحص مساعد (2026-12-11):** ✅ موجود؛ التثبيت من خارج المتجر مسؤولية أمنية على المستخدم، ويقتصر على مصادر يثق بها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02CvXfMybEToejzNcJBX9cHeDUft2iZ4KvA6NTnMHa8cm9M7CNXm8XieFVxhGbiKCMl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 143. super-productivity — `super-productivity/super-productivity`
+- **الرابط:** https://github.com/super-productivity/super-productivity
+- **وش تسوي:** قائمة مهام وتتبّع وقت ومخطط يومي، يعمل دون اتصال وبياناته محلية.
+- **النجوم والترخيص:** ⭐ 24,539 — MIT (من بطاقة المنشور) — TypeScript، آخر دفع 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً وناضج؛ يُفحص النسخ الاحتياطي والمزامنة قبل نقل مهام حقيقية إليه، وترخيص MIT ظهر في بطاقة المنشور ولم يُجلب من GitHub بسبب حد المعدل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0NA6Yfr54nBSYJjmUNhKrJHtJatWF3WqckGBx9LZg5VV4skQFY9gfNdyePtezerx4l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 144. puter — `HeyPuter/puter`
+- **الرابط:** https://github.com/HeyPuter/puter
+- **وش تسوي:** «حاسوب سحابي» كامل داخل المتصفح بسطح مكتب وملفات وتطبيقات، قابل للاستضافة الذاتية.
+- **النجوم والترخيص:** ⭐ 44,358 — AGPL-3.0 — TypeScript، آخر دفع 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ثقيل، وقيمته في الاستضافة الذاتية، وAGPL-3.0 يفرض التزامات عند تقديمه خدمة للغير.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0TYKuoZwRUBDPqSJFZ9EtqRRLwpcegjtKmWEGGWSDeDBuJ32NRCRQTkdizm4RR2pal&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 145. OpenMontage — `OpenMontageInc/OpenMontage`
+- **الرابط:** https://github.com/OpenMontageInc/OpenMontage
+- **وش تسوي:** نظام إنتاج فيديو مفتوح المصدر تقوده وكلاء ذكاء اصطناعي، يحوّل مساعد البرمجة إلى استوديو فيديو بخطوط إنتاج متعددة.
+- **النجوم والترخيص:** ⭐ 87,021 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ظهر في المنشور باسم calesthio/OpenMontage ويبدو أن الملكية انتقلت إلى OpenMontageInc. قبل التجربة تُفحص متطلبات التشغيل ومفاتيح API المدفوعة المحتملة وتبعات AGPL.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02FJmXfhtDSJiP34WAqUe3CKc5GqhhqZ9VkYzsJf2fWMZ7pTpm542zhrK15cCCtwEZl — لم تُثبّت ولم تُجرّب بعد.
+- **ملاحظة:** الاسم في منشور فيسبوك: calesthio/OpenMontage
+
+## 146. local-ai-note-taker — `lynote-ai/local-ai-note-taker`
+- **الرابط:** https://github.com/lynote-ai/local-ai-note-taker
+- **وش تسوي:** مسجّل اجتماعات محلي بلا بوت، تفريغ بـWhisper على الجهاز وكتابة محاضر بالذكاء الاصطناعي، والتسجيلات لا تغادر الجهاز.
+- **النجوم والترخيص:** ⭐ 227 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود؛ يلزم التأكد من دعم العربية فعلياً في التفريغ وتجربته على تسجيل قصير غير حسّاس أولاً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02mTT922YpgWU1yAykxNAjm4222Z9yAfS1DQTgGwh8GH7o95xskrY421nbRb4egq9Pl — لم تُثبّت ولم تُجرّب بعد.
+
+## 147. unprompted — `mocasus/unprompted`
+- **الرابط:** https://github.com/mocasus/unprompted
+- **وش تسوي:** محرك تصميم ويب موجَّه فنياً ومرشّح ضد التصاميم النمطية لوكلاء البرمجة، مع فحوص WCAG وخادم MCP.
+- **النجوم والترخيص:** ⭐ 727 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يُجرّب على صفحة تجريبية ويُتحقق من توافقه مع Node 20+.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02EaQkorw3eyE8bQ6XxMBwGtvxHzL7AuTqfUNsbghRK3Utr9VQVZi5A9NKRktiWpiil — لم تُثبّت ولم تُجرّب بعد.
+
+## 148. rea — `morluto/rea`
+- **الرابط:** https://github.com/morluto/rea
+- **وش تسوي:** أداة MCP للهندسة العكسية تربط وكلاء البرمجة لتحليل سلوك التطبيقات والملفات التنفيذية وإعادة بناء منطقها وواجهتها.
+- **النجوم والترخيص:** ⭐ 496,498 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً؛ يُستخدم فقط على برامج يملك عامر حق تحليلها أو لأغراض تعليمية/أمنية مشروعة، مع التحقق من مصدر التثبيت الرسمي لوجود أسماء مشابهة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Tech Secured تيك سيكيورد: https://www.facebook.com/techsecured24/posts/pfbid0moCVtKVbeRqMabWkevY2uhcAfrvTbDPKkSCVB7Lr38uZuENrow4hoLt9DfhhfgDPl — لم تُثبّت ولم تُجرّب بعد.
+
+## 149. local-deep-research — `LearningCircuit/local-deep-research`
+- **الرابط:** https://github.com/LearningCircuit/local-deep-research
+- **وش تسوي:** مساعد بحث عميق بالذكاء الاصطناعي يعمل محلياً/ذاتي الاستضافة، يبحث في الويب ومصادر أكاديمية ومستندات خاصة وينتج تقارير باستشهادات مع تخزين محلي مشفّر.
+- **النجوم والترخيص:** ⭐ 9,778 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مطابقة المنشور للمستودع عالية الثقة بعنوانه وشاراته (9.7K نجمة وMIT ونحو 95% SimpleQA والتشغيل على RTX 3090) وإن لم يظهر اسم المالك في نص الصورة. «محلي» لا يعني بلا إنترنت مع نموذج سحابي أو بحث خارجي، والقضايا المفتوحة كثيرة (2,646).
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Next tech: https://www.facebook.com/permalink.php?story_fbid=pfbid0gQLgsXFhUwa6VKQTusH54NCLpiAgaqPNgJSsfZuXurHq54XAo4v8zcvr68fyQ9Cnl&id=61596191734723 — لم تُثبّت ولم تُجرّب بعد.
