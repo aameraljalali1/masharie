@@ -1293,3 +1293,143 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 9,778 — MIT — Python، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مطابقة المنشور للمستودع عالية الثقة بعنوانه وشاراته (9.7K نجمة وMIT ونحو 95% SimpleQA والتشغيل على RTX 3090) وإن لم يظهر اسم المالك في نص الصورة. «محلي» لا يعني بلا إنترنت مع نموذج سحابي أو بحث خارجي، والقضايا المفتوحة كثيرة (2,646).
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Next tech: https://www.facebook.com/permalink.php?story_fbid=pfbid0gQLgsXFhUwa6VKQTusH54NCLpiAgaqPNgJSsfZuXurHq54XAo4v8zcvr68fyQ9Cnl&id=61596191734723 — لم تُثبّت ولم تُجرّب بعد.
+
+## 150. ECC (everything-claude-code) — `affaan-m/ECC`
+- **الرابط:** https://github.com/affaan-m/ECC
+- **وش تسوي:** نظام تحسين أداء وكلاء البرمجة: مهارات وذاكرة وأمان وتطوير بحثي أولاً لـClaude Code وCodex وCursor وغيرها.
+- **النجوم والترخيص:** ⭐ 321,247 — MIT — JavaScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً؛ كان اسمه everything-claude-code وأُعيدت تسميته ECC، ويحتاج مراجعة مكوناته قبل تثبيت أي مهارات/خطافات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid02oadjHnSL65JZ8pckSTqNuHcsKkbDPFRjXU4uD4vCyn27seaHBAgBfTeB2DABvtayl — لم تُثبّت ولم تُجرّب بعد.
+
+## 151. prompt-master — `nidhinjs/prompt-master`
+- **الرابط:** https://github.com/nidhinjs/prompt-master
+- **وش تسوي:** مهارة Claude تكتب برومبتات دقيقة لأي أداة ذكاء اصطناعي مع الحفاظ على السياق والذاكرة دون هدر رموز.
+- **النجوم والترخيص:** ⭐ 16,823 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مهارة نصية، يُراجع محتواها قبل إضافتها لأي وكيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid02VhEFkmLvEx6ohfCGapzZFS7jpbSGs9KFjSD1dwv4xFeiSYd4K8FFQAA9j5X9SMxKl — لم تُثبّت ولم تُجرّب بعد.
+
+## 152. OpenHands — `OpenHands/OpenHands`
+- **الرابط:** https://github.com/OpenHands/OpenHands
+- **وش تسوي:** منصة تطوير برمجي موجّهة بالذكاء الاصطناعي: وكيل يقرأ الكود وينفذ مهام برمجية.
+- **النجوم والترخيص:** ⭐ 95,362 — MIT — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً؛ يحتاج نموذجاً/مفتاح API وبيئة معزولة قبل تجربته على كود حقيقي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0igNsHxZpvDVrwz2CSeFyqPatvmc6NsEUqwXXtubvFpHSh5cMyyxouRkh7o1eKCjol&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 153. OWASP Cheat Sheet Series — `OWASP/CheatSheetSeries`
+- **الرابط:** https://github.com/OWASP/CheatSheetSeries
+- **وش تسوي:** سلسلة أوراق مرجعية مختصرة عالية القيمة في موضوعات أمن التطبيقات من OWASP.
+- **النجوم والترخيص:** ⭐ 34,422 — CC BY-SA 4.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مرجع توثيقي موثوق لأمن التطبيقات.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02ZqJpqqZZr6eZQgqbdhXcr86hxkD5S63ubc9Z8nAnxvogsLDfRjSxfx9frBeUwp5cl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 154. tldr pages — `tldr-pages/tldr`
+- **الرابط:** https://github.com/tldr-pages/tldr
+- **وش تسوي:** صفحات شرح مختصرة تعاونية لأوامر الطرفية بدل صفحات man الطويلة.
+- **النجوم والترخيص:** ⭐ 64,408 — CC BY 4.0 (المحتوى) / MIT (السكربتات)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مرجع سريع آمن للقراءة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02KuhX17JCZ46ciE7JfVvBC5Z83jWP6cyQJVyd95MhNuPy2GST2WZpCuChfotUksyrl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 155. gitleaks — `gitleaks/gitleaks`
+- **الرابط:** https://github.com/gitleaks/gitleaks
+- **وش تسوي:** أداة تكشف الأسرار والمفاتيح المسربة في المستودعات وسجل Git.
+- **النجوم والترخيص:** ⭐ 31,731 — MIT — Go، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مفيد لفحص مستودعات عامر قبل النشر، ولا يغني عن تدوير أي سر ظهر فعلاً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02hzBoWvHW1PNpKEMY9RhmwEHHR8fcMJkSXVk6LZAtpnA35P182QLSUuAP8mPPd5ugl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 156. nuclei — `projectdiscovery/nuclei`
+- **الرابط:** https://github.com/projectdiscovery/nuclei
+- **وش تسوي:** ماسح ثغرات سريع قابل للتخصيص بقوالب YAML من مجتمع ProjectDiscovery.
+- **النجوم والترخيص:** ⭐ 33,712 — MIT — Go، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يُستخدم فقط على أنظمة يملك عامر حق فحصها أو بإذن صريح.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02De2bxX7PZaoHWSNJxJrBkaQWun5hXbqW9Snwm3DLdrpYjhXxLrPmUrufspZPggT9l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 157. first-contributions — `firstcontributions/first-contributions`
+- **الرابط:** https://github.com/firstcontributions/first-contributions
+- **وش تسوي:** مشروع يساعد المبتدئين على تنفيذ أول مساهمة في مشاريع مفتوحة المصدر خطوة بخطوة.
+- **النجوم والترخيص:** ⭐ 57,149 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مرجع تعليمي للمبتدئين.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02z8Z3NtTrKzWNHF9N4euvjidKhXqdpj6DvR3N3kQowfZoqMDZ6cWUHV43rQLd9Vgyl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 158. ente — `ente/ente`
+- **الرابط:** https://github.com/ente/ente
+- **وش تسوي:** سحابة مشفرة طرفاً لطرف للصور والملفات، مفتوحة المصدر وقابلة للاستضافة الذاتية.
+- **النجوم والترخيص:** ⭐ 31,012 — AGPL-3.0 — Dart، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ترخيص AGPL-3.0، ويُتحقق من خطة الاستضافة/الاستضافة الذاتية قبل نقل صور حقيقية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0Y6iuGXEVXtXYo2ArKuunEgfiFF4X2RDSLNRFRpVeWfPiNhCfBfmqRLyBvsaBM5gHl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 159. cobalt — `imputnet/cobalt`
+- **الرابط:** https://github.com/imputnet/cobalt
+- **وش تسوي:** أداة مفتوحة المصدر لتنزيل الوسائط من منصات مختلفة دون إعلانات.
+- **النجوم والترخيص:** ⭐ 47,895 — AGPL-3.0 — Svelte، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يُستخدم لتنزيل محتوى يملك عامر حق حفظه فقط، وترخيصه AGPL-3.0.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02i3tzVAU8h8vk5oJwTko72j1YQYzmvL4wHg7UWPgpnSRVCHNdZgfhJyQqfemvQhvDl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 160. sherlock — `sherlock-project/sherlock`
+- **الرابط:** https://github.com/sherlock-project/sherlock
+- **وش تسوي:** أداة تبحث عن حسابات اسم مستخدم واحد عبر الشبكات الاجتماعية.
+- **النجوم والترخيص:** ⭐ 122,408 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يُستخدم لأغراض مشروعة كفحص اسم عامر نفسه، لا لتتبع أشخاص دون حق.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02uBDecFvCkQcfPocSo3gxevmi6ymXFDwbLp4gGr7eQSrASQZB5BxQ7J87Fc3nmoP3l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 161. scrcpy — `Genymobile/scrcpy`
+- **الرابط:** https://github.com/Genymobile/scrcpy
+- **وش تسوي:** يعرض شاشة جهاز أندرويد على الحاسوب ويتيح التحكم فيه.
+- **النجوم والترخيص:** ⭐ 157,119 — Apache-2.0 — C، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً؛ يحتاج ADB وتفعيل تصحيح USB على جهاز عامر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02XFgicbYDk6hnsUe571wGeUsCWSDFezTSv6u6T1SzQv7swB8ZBbZ1E74yuWFEjT6Pl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 162. markitdown — `microsoft/markitdown`
+- **الرابط:** https://github.com/microsoft/markitdown
+- **وش تسوي:** أداة Python من Microsoft لتحويل الملفات ومستندات Office إلى Markdown.
+- **النجوم والترخيص:** ⭐ 200,955 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط جداً من Microsoft؛ يُجرّب على مستند غير حساس أولاً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0bkaetxrC4LEoACmQwsHczWLNpWkgXUCqX3iwYmH8AsSh5QMhVJpRUJQ5AuotufBBl — لم تُثبّت ولم تُجرّب بعد.
+
+## 163. free-for-dev — `ripienaar/free-for-dev`
+- **الرابط:** https://github.com/ripienaar/free-for-dev
+- **وش تسوي:** قائمة خدمات SaaS وPaaS وIaaS ذات خطط مجانية تهم المطورين وDevOps.
+- **النجوم والترخيص:** ⭐ 145,323 — الترخيص غير مؤكد من ملف جذري، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة مرجعية، لم أؤكد ملف ترخيص في جذره وقت الفحص، وتُتحقق شروط كل خدمة قبل الاعتماد عليها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0P1tDc7pcZiYUQh8JZA2i6FbusP3R1nePFiYQsyfFQ5S5o5645WYTpTwEJgX1Y72Yl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 164. claude-code-templates — `davila7/claude-code-templates`
+- **الرابط:** https://github.com/davila7/claude-code-templates
+- **وش تسوي:** سجل وأداة CLI مفتوحة المصدر لمكونات Claude Code: وكلاء وأوامر ومهارات وخطافات وخوادم MCP وإعدادات.
+- **النجوم والترخيص:** ⭐ 34,966 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُراجع أي قوالب/خطافات قبل تثبيتها في بيئة عامر.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0yqbRSVuXrW4YEwayAsfe9wnJu1w6B2nDNdLShPdX3jXiABNVTqyB1yCcgiAD6KnWl — لم تُثبّت ولم تُجرّب بعد.
+
+## 165. skill-recorder — `microsoft/skill-recorder`
+- **الرابط:** https://github.com/microsoft/skill-recorder
+- **وش تسوي:** تطبيق سطح مكتب يسجل جلسة عملك على الشاشة ويعيد بناءها بGitHub Copilot SDK كمهارة أو أتمتة قابلة لإعادة التنفيذ.
+- **النجوم والترخيص:** ⭐ 6,013 — MIT — TypeScript، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط من Microsoft؛ يسجل الشاشة، فلا يُجرّب إلا على جلسة غير حساسة وبعد مراجعة ما يرفعه.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0EFVnjB4W8uymTkdtkg4eHd6iNsaeofbUie2FXjvGECwjBG6gJDZZHCmKv6sbvpZkl — لم تُثبّت ولم تُجرّب بعد.
+
+## 166. ML-From-Scratch — `eriklindernoren/ML-From-Scratch`
+- **الرابط:** https://github.com/eriklindernoren/ML-From-Scratch
+- **وش تسوي:** تنفيذات تعليمية بسيطة بـNumPy لنماذج وخوارزميات تعلم آلي من الصفر، من الانحدار الخطي إلى التعلم العميق.
+- **النجوم والترخيص:** ⭐ 33,515 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مرجع تعليمي، ليست مكتبة إنتاجية.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid028T216bGK3Jq7d2hiZ7obfUtWgdQQ6ANYpSu2teDhHPiUQHCDnELtQbg7tWDPXFqSl — لم تُثبّت ولم تُجرّب بعد.
+
+## 167. TokenEconomizer — `microsoft/TokenEconomizer`
+- **الرابط:** https://github.com/microsoft/TokenEconomizer
+- **وش تسوي:** نظام من Microsoft لضبط تكلفة وكلاء البرمجة اعتماداً على الخبرة دون فتح صندوق النموذج.
+- **النجوم والترخيص:** ⭐ 8,842 — MIT — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط من Microsoft؛ ادعاءات خفض التكلفة في المنشور لم أتحقق منها تجريبياً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0iDHAzcRdmuyhPkovzBizNx4GovF9LTfoDHGTx5ccgFqpw6hRQrbWUXEmHDi9U9SQl — لم تُثبّت ولم تُجرّب بعد.
+
+## 168. knowledge-work-plugins — `anthropics/knowledge-work-plugins`
+- **الرابط:** https://github.com/anthropics/knowledge-work-plugins
+- **وش تسوي:** مستودع Anthropic الرسمي لإضافات مفتوحة المصدر لعمال المعرفة في Claude Cowork، تحوّل Claude لمتخصص حسب الدور والفريق.
+- **النجوم والترخيص:** ⭐ 37,898 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ المالك الصحيح anthropics لا anthropic كما ظهر في صورة المنشور، وتُراجع الإضافات قبل تفعيلها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0hn3x8ZSbUuCsfGVCfCjg5g6g2HnCuRMhEJdzaZHhM1QFCcDic8FXm4YMR9sMkvuwl — لم تُثبّت ولم تُجرّب بعد.
+
+## 169. financial-services — `anthropics/financial-services`
+- **الرابط:** https://github.com/anthropics/financial-services
+- **وش تسوي:** أدوات ومهارات Claude للخدمات المالية والاستثمار من Anthropic (حسب منشور فيسبوك).
+- **النجوم والترخيص:** ⭐ 41,794 — Apache-2.0 — Python، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وصف GitHub فارغ وقت الفحص، فالوصف هنا من منشور فيسبوك، ولا يُعتمد لأي قرار مالي دون تحقق مستقل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil ابراهيم خليل: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0GsHmFi526mrfLvmaLeTQFcu7Zebf6LA67cBQJyku5bZbsxF9TUboQKB8iooCqcJFl — لم تُثبّت ولم تُجرّب بعد.
