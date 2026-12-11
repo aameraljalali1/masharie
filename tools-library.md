@@ -2274,3 +2274,283 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى تعليمي رسمي.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0pTYSFUZxQXgexdpF7NZHfLLkgc6UUMWMhP3ixLPCuJSYm8VcSz1Afr5untvaSG6tl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
+
+## 290. terminal — `microsoft/terminal`
+- **الرابط:** https://github.com/microsoft/terminal
+- **وش تسوي:** Windows Terminal الحديث ومضيف وحدة تحكم ويندوز الأصلي في مكان واحد
+- **النجوم والترخيص:** ⭐ 105,638 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid05aPUn37o13Ne6GGv8u5BeA2rqweQbm7qUGHrWXsD35pSrENAxovfKqafCnmjaP6Nl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 291. fd — `sharkdp/fd`
+- **الرابط:** https://github.com/sharkdp/fd
+- **وش تسوي:** بديل بسيط وسريع وسهل الاستخدام لأمر find
+- **النجوم والترخيص:** ⭐ 45,503 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02W1HNjLuYnp6jhBBAWDgfDpxNwkEiHNLX2yTHJRyw36xMNbq6JjQ1vrx2d89gjK3Dl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 292. bat — `sharkdp/bat`
+- **الرابط:** https://github.com/sharkdp/bat
+- **وش تسوي:** نسخة مطوّرة من cat مع تلوين الصياغة وترقيم الأسطر
+- **النجوم والترخيص:** ⭐ 61,917 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02MrHzNMWYBV3w2HLkKKgDpgdT3vDnmauiU9rxfB9Pqm4n9mfAr6e2Bt2UCUEPwrrsl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 293. fish-shell — `fish-shell/fish-shell`
+- **الرابط:** https://github.com/fish-shell/fish-shell
+- **وش تسوي:** صدفة سطر أوامر تفاعلية سهلة الاستخدام
+- **النجوم والترخيص:** ⭐ 34,723 — GPL-2.0 لمعظم الكود، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid037o3JZvS5zTV63ojNzzKRSPqpiBQKQjndJoVwDbhUZxaKwqYhhU6wfBjJPmq5bQxNl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 294. ohmyzsh — `ohmyzsh/ohmyzsh`
+- **الرابط:** https://github.com/ohmyzsh/ohmyzsh
+- **وش تسوي:** إطار مجتمعي لإدارة إعدادات zsh بمئات الإضافات والثيمات
+- **النجوم والترخيص:** ⭐ 191,239 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02mpRecEQxgdYqhywyDrr3pf9PzTAbomEqBnecvz8oQg8kZN1urreBcUbpQf8ajvbrl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 295. rich — `Textualize/rich`
+- **الرابط:** https://github.com/Textualize/rich
+- **وش تسوي:** مكتبة بايثون لعرض نصوص غنية ومنسقة في الطرفية
+- **النجوم والترخيص:** ⭐ 58,116 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02cSEd1TKuAyNNzCKw2aGFUJVWmjxLTFHm2szcq89j3HaWCUfywSZNLT7L5dVjmg3bl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 296. awesome-go — `avelino/awesome-go`
+- **الرابط:** https://github.com/avelino/awesome-go
+- **وش تسوي:** قائمة منتقاة لأطر ومكتبات وبرامج لغة Go
+- **النجوم والترخيص:** ⭐ 198,990 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0AFmyv8uwgKXuM8KBho6pKF6HuyUBHsvCZRjEAqmUeYxyoqm5vrVbyadSNnP1uzR1l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 297. docusaurus — `meta/docusaurus`
+- **الرابط:** https://github.com/meta/docusaurus
+- **وش تسوي:** بناء مواقع توثيق مفتوحة المصدر سهلة الصيانة
+- **النجوم والترخيص:** ⭐ 66,897 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0yLgfmHTNKobtAAbZZVrLmRfFVqctYNojnetyw2sLyMhNvUzRtwxAvDRsZB72g5uil&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 298. 30-Days-Of-Python — `Asabeneh/30-Days-Of-Python`
+- **الرابط:** https://github.com/Asabeneh/30-Days-Of-Python
+- **وش تسوي:** دليل تعليمي خطوة بخطوة لتعلم بايثون في 30 يوماً
+- **النجوم والترخيص:** ⭐ 80,521 — لم يُؤكد ملف ترخيص بين الأسماء المفحوصة، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02tdDvvku3TFdxwrUAv5r2hWMx9dfuUdGdGWYKr3QPEq3p1oCyNPYuR69cTVpznYddl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 299. langchain — `langchain-ai/langchain`
+- **الرابط:** https://github.com/langchain-ai/langchain
+- **وش تسوي:** منصة هندسة الوكلاء الذكيين وبناء تطبيقات نماذج اللغة
+- **النجوم والترخيص:** ⭐ 150,658 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0fPFzWpW2bGTLsPWfLYMYZfvjBfXes8RcpPD8jkeDfLL3kaAtf7fVTW5ZtCojWdCCl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 300. pytorch — `pytorch/pytorch`
+- **الرابط:** https://github.com/pytorch/pytorch
+- **وش تسوي:** شبكات عصبية ديناميكية في بايثون مع تسريع GPU
+- **النجوم والترخيص:** ⭐ 105,997 — BSD-style بحسب ملف LICENSE، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0vRJVeMhXTsjHz3mXY8dZAheNm5mAz34qUL76L7MG86fKRhjrj4TEvN2Edi5B76WJl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 301. flutter — `flutter/flutter`
+- **الرابط:** https://github.com/flutter/flutter
+- **وش تسوي:** إطار Google لبناء تطبيقات جميلة مترجمة أصلاً للجوال والويب وسطح المكتب
+- **النجوم والترخيص:** ⭐ 181,640 — BSD-3-Clause، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0WQm39ngFRh82jWEbaZMBcEDR6EeYawJP6duZcMgbbeVMTN2EJfRknZRUZ9jzTZExl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 302. FFmpeg — `FFmpeg/FFmpeg`
+- **الرابط:** https://github.com/FFmpeg/FFmpeg
+- **وش تسوي:** مجموعة أدوات ومكتبات وسائط احترافية للصوت والفيديو
+- **النجوم والترخيص:** ⭐ 69,235 — LGPL لمعظم الملفات، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02VQmaHRHxi7f8eKUM4HxM4cTzaK3fw3JLH2XYG8z4P947tvjsNY5TyM6afrYtFMHHl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 303. Motrix — `agalwood/Motrix`
+- **الرابط:** https://github.com/agalwood/Motrix
+- **وش تسوي:** مدير تنزيل كامل الميزات يدعم HTTP وBitTorrent وMagnet
+- **النجوم والترخيص:** ⭐ 59,474 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid024gqqEZpcR88KnGXaJNzz99diqyZ5VoA923ho4NBWWAUuJC6tGoLQbutbs4Sk62w7l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 304. FreeTube — `FreeTubeApp/FreeTube`
+- **الرابط:** https://github.com/FreeTubeApp/FreeTube
+- **وش تسوي:** مشغّل يوتيوب مفتوح المصدر يحمي الخصوصية
+- **النجوم والترخيص:** ⭐ 22,680 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0GUwG2Y28zZsNgLvXo2jxzNx37wKs37sJ3moYQEFsEH8Wy9dNf46nbU6ES652czVGl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 305. iina — `iina/iina`
+- **الرابط:** https://github.com/iina/iina
+- **وش تسوي:** مشغّل فيديو حديث لنظام macOS
+- **النجوم والترخيص:** ⭐ 47,511 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0YoEtHiEsxRb179ELuQDUEfftsgdjJQDE5cSt1Vn7zjLLS9M3jP4Nrgsz26jGxk7Gl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 306. traefik — `traefik/traefik`
+- **الرابط:** https://github.com/traefik/traefik
+- **وش تسوي:** بروكسي عكسي وموازن حمل سحابي أصلي للتطبيقات
+- **النجوم والترخيص:** ⭐ 66,094 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02iEbk12S3fxwy5BP5tus1gxAN8aRv2TMtZq6KWeFTE1xpdrQi5Sxo9qjpuj5C6GGAl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 307. cypress — `cypress-io/cypress`
+- **الرابط:** https://github.com/cypress-io/cypress
+- **وش تسوي:** اختبار سريع وموثوق لكل ما يعمل في المتصفح
+- **النجوم والترخيص:** ⭐ 51,085 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid08F2jhV6sFUxGQEC7zLHXi2kPc8RBehzSUc6JvYbmuZCnPLYD27vaKezGESLdSFyhl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 308. espanso — `espanso/espanso`
+- **الرابط:** https://github.com/espanso/espanso
+- **وش تسوي:** موسّع نصوص متعدد المنصات يحترم الخصوصية
+- **النجوم والترخيص:** ⭐ 14,919 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid032z7iabvPR1kxyZdBbUpJVrqL4rEj2KiwUerjmix1Dr99cvL2wctZZhmKvKsTqo53l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 309. Stirling-PDF — `Stirling-Tools/Stirling-PDF`
+- **الرابط:** https://github.com/Stirling-Tools/Stirling-PDF
+- **وش تسوي:** تطبيق PDF قوي لتحرير الملفات وتحويلها على أي جهاز
+- **النجوم والترخيص:** ⭐ 98,645 — MIT (وأجزاء بتراخيص أخرى بحسب ملف الترخيص)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02KyjfFVTxM24RoLjbfLBu1ijegbGPF45T5Djjr1zJfEht8J9PBmE7QNsU78VPm1M4l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 310. xtool — `xtool-org/xtool`
+- **الرابط:** https://github.com/xtool-org/xtool
+- **وش تسوي:** بناء تطبيقات Swift وApple من Linux وWindows
+- **النجوم والترخيص:** ⭐ 17,365 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0Uc7QKCQMUMDfdgbuQgmE4EDKhG15KHbHxzCD522iosRHeyBwqJgHcKL6MTm9qzzVl — لم تُثبّت ولم تُجرّب بعد.
+
+## 311. tamserve — `aryamandarda/tamserve`
+- **الرابط:** https://github.com/aryamandarda/tamserve
+- **وش تسوي:** محرك تتبع مباشر متعدد الكاميرات بنماذج تجزئة على GPU واحد
+- **النجوم والترخيص:** ⭐ 304 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid023ajJ15CPsLEMuqgUDrgm3TELjML8BCz3NZZjTTwtUbEYmrGECxQaXmMorBWNinKrl — لم تُثبّت ولم تُجرّب بعد.
+
+## 312. turbo-browser-mcp — `Tthanh2k6/turbo-browser-mcp`
+- **الرابط:** https://github.com/Tthanh2k6/turbo-browser-mcp
+- **وش تسوي:** خادم MCP لأتمتة المتصفح فوق Playwright
+- **النجوم والترخيص:** ⭐ 162 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid032eLm2TAGRs86iTx7aZEprQG33cUant66FAThRvYSmykm1n2hyaHSTtc4UzYg6uzNl — لم تُثبّت ولم تُجرّب بعد.
+
+## 313. agent-desktop-fleet — `CodeGeek04/agent-desktop-fleet`
+- **الرابط:** https://github.com/CodeGeek04/agent-desktop-fleet
+- **وش تسوي:** أسطول أسطح مكتب Linux معزولة لوكلاء الذكاء عبر MCP
+- **النجوم والترخيص:** ⭐ 270 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02ABd5HoVjvoB2Eyz1XPKrnouYFmyFab27TWRBgzEkVCbXjMvUFPmJmL6qUDcxq9HXl — لم تُثبّت ولم تُجرّب بعد.
+
+## 314. ratchet — `itsthecsguy/ratchet`
+- **الرابط:** https://github.com/itsthecsguy/ratchet
+- **وش تسوي:** فحص وفرض قواعد مهارات الوكلاء بشكل حتمي
+- **النجوم والترخيص:** ⭐ 518 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02cukYFhqu3jcCHuu24c3GWr8vBiZ6jkCQXmdwvrtLnq6wcap6t8CV1tfhuV3GtX1Yl — لم تُثبّت ولم تُجرّب بعد.
+
+## 315. alyn — `tammo1007/alyn`
+- **الرابط:** https://github.com/tammo1007/alyn
+- **وش تسوي:** مكتبة مهارات ذكاء اصطناعي مجانية للوكلاء
+- **النجوم والترخيص:** ⭐ 156 — MIT، آخر تحديث 2026-12-10
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02i2UFYmRTC3c49QFs5uGBv3xSC8e1UYQYUK1LhfU5LWfgd4fhkJJvTCB7L3JVTMWKl — لم تُثبّت ولم تُجرّب بعد.
+
+## 316. lot-map — `alexeyw/lot-map`
+- **الرابط:** https://github.com/alexeyw/lot-map
+- **وش تسوي:** خريطة بصرية حية لعمل Claude Code محلياً
+- **النجوم والترخيص:** ⭐ 1,289 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02yyuyPCiB7iciGsSdaq7JuW6kypRgttd2totFJL3uJ3MVDnDb9vQEQvp73RgcZAUyl — لم تُثبّت ولم تُجرّب بعد.
+
+## 317. generate-icons — `sergiobanhos/generate-icons`
+- **الرابط:** https://github.com/sergiobanhos/generate-icons
+- **وش تسوي:** مهارة توليد مكتبة أيقونات SVG مطابقة لنظام تصميم المشروع
+- **النجوم والترخيص:** ⭐ 304 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0Uo4HGfUX3dgiW5zVDA5DBxkAvNNw48koEsQadfbAECqNJNrhnKSRsKb27ore2qWYl — لم تُثبّت ولم تُجرّب بعد.
+
+## 318. article2media — `threerocks/article2media`
+- **الرابط:** https://github.com/threerocks/article2media
+- **وش تسوي:** مهارة تحويل مقال أو فيديو إلى محتوى بصري قابل للنشر
+- **النجوم والترخيص:** ⭐ 687 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02N4WhcudccNiRgFdL9uuhKXfwWCud3H3jAeALRthh2gfPeAd7omCxTejhhvyfUSLXl — لم تُثبّت ولم تُجرّب بعد.
+
+## 319. PID-to-Knowledge-Graph — `ScottDuncanAI/PID-to-Knowledge-Graph`
+- **الرابط:** https://github.com/ScottDuncanAI/PID-to-Knowledge-Graph
+- **وش تسوي:** تحويل مخططات P&ID من PDF إلى رسم معرفي
+- **النجوم والترخيص:** ⭐ 590 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0sgVqzJGSDsafR5Nmw7TxTs6fp5QJVghSxnAXtoRiTiov1BAQYZYSxG1gVjzN3GA5l — لم تُثبّت ولم تُجرّب بعد.
+
+## 320. coral — `withcoral/coral`
+- **الرابط:** https://github.com/withcoral/coral
+- **وش تسوي:** طبقة تنفيذ لربط الوكلاء بأنظمة المؤسسات
+- **النجوم والترخيص:** ⭐ 5,052 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02kGDHkmgow8zC3qviBFtY6qLD7C9ag54taGRU9weuWt4penzdpQHGa1abm5tmbNu2l — لم تُثبّت ولم تُجرّب بعد.
+
+## 321. ray-sticker-shop — `imraywang/ray-sticker-shop`
+- **الرابط:** https://github.com/imraywang/ray-sticker-shop
+- **وش تسوي:** توليد حزمة ملصقات GIF متحركة متسقة من صورة
+- **النجوم والترخيص:** ⭐ 554 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0w3shpsVF5Y7838g7jHMjuCHB1wnGkvSxnxXugir3ahYetDARLbdGWEZz3rCyFRE1l — لم تُثبّت ولم تُجرّب بعد.
+
+## 322. codebase-memory-mcp — `DeusData/codebase-memory-mcp`
+- **الرابط:** https://github.com/DeusData/codebase-memory-mcp
+- **وش تسوي:** محرك ذكاء كود لوكلاء البرمجة عبر MCP
+- **النجوم والترخيص:** ⭐ 49,923 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/1534265214860640/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 323. harness — `revfactory/harness`
+- **الرابط:** https://github.com/revfactory/harness
+- **وش تسوي:** مهارة وصفية تصمم فرق وكلاء متخصصة وتولّد مهاراتهم
+- **النجوم والترخيص:** ⭐ 9,453 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02CP3dnMK8SWPcGJcbDyDG4aqqgLsWYC53SJQjJXPnYTaH2ZYFBrTMXHKuuQgkc7zpl — لم تُثبّت ولم تُجرّب بعد.
+
+## 324. Open-Generative-AI — `Anil-matcha/Open-Generative-AI`
+- **الرابط:** https://github.com/Anil-matcha/Open-Generative-AI
+- **وش تسوي:** استوديو مفتوح المصدر لتوليد الصور والفيديو بالذكاء الاصطناعي
+- **النجوم والترخيص:** ⭐ 38,588 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0w1FSHeyeQDQoig4c3iDSxnNDmx4zzSpu3vGTjnmXQMc1MnXvebRY2fNM5iaR95AXl — لم تُثبّت ولم تُجرّب بعد.
+
+## 325. crawl4ai — `unclecode/crawl4ai`
+- **الرابط:** https://github.com/unclecode/crawl4ai
+- **وش تسوي:** زاحف ومستخرج ويب مفتوح المصدر صديق لنماذج LLM
+- **النجوم والترخيص:** ⭐ 88,861 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02tbTZxYjkyVWJzpd2bh3n7ovjPair4KWocZmYpPRRu58Qb3TyUU9Dxb1B3pFzpWUEl — لم تُثبّت ولم تُجرّب بعد.
+
+## 326. browser-use — `browser-use/browser-use`
+- **الرابط:** https://github.com/browser-use/browser-use
+- **وش تسوي:** جعل المواقع قابلة لاستخدام وكلاء الذكاء الاصطناعي وأتمتة المهام أونلاين
+- **النجوم والترخيص:** ⭐ 123,241 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02tbTZxYjkyVWJzpd2bh3n7ovjPair4KWocZmYpPRRu58Qb3TyUU9Dxb1B3pFzpWUEl — لم تُثبّت ولم تُجرّب بعد.
+
+## 327. awesome-ai-apps — `Arindam200/awesome-ai-apps`
+- **الرابط:** https://github.com/Arindam200/awesome-ai-apps
+- **وش تسوي:** مجموعة مشاريع RAG ووكلاء وworkflows وخوادم MCP قابلة للتشغيل
+- **النجوم والترخيص:** ⭐ 17,307 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid025FbfgNNHemSKs2SU9BKnjFBwP267z45B6X2zd8an3AdJejbXKpEqKQ5W7XiiHeg3l — لم تُثبّت ولم تُجرّب بعد.
+
+## 328. graphify — `Graphify-Labs/graphify`
+- **الرابط:** https://github.com/Graphify-Labs/graphify
+- **وش تسوي:** مهارة لمساعدات البرمجة تحوّل مجلد كود أو مخططات SQL إلى رسم معرفي
+- **النجوم والترخيص:** ⭐ 159,849 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0hsHk9wGmeQNg5nfHypUtBuxh4eqKj2vcsoyQgdkFoNXShBRrzoDo2aytZthfYuy5l&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 329. ClawTeam — `HKUDS/ClawTeam`
+- **الرابط:** https://github.com/HKUDS/ClawTeam
+- **وش تسوي:** إطار أسراب وكلاء ذاتية التنظيم لتدريب النماذج وتحسينها
+- **النجوم والترخيص:** ⭐ 5,563 — MIT، آخر تحديث 2026-12-10
+- **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0EUCvuG22Rj1TnLExUK3Y3i2kDca69JJ6H8w7tjXABunPgJN7EimuxCjqVoHd4rjTl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
