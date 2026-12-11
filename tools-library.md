@@ -1713,3 +1713,143 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 31,893 — Apache-2.0 — TypeScript، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكيل بآلة افتراضية فلا يُمنح حسابات دون عزل ومراجعة.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil: https://www.facebook.com/IbrahiimKhallil/posts/pfbid0cvwcBUv6pVy4jcqJGu8zMwQyHgo8QaP59pfrLPCBvfD8S56LZ4kNFsWeH83inoX2l — لم تُثبّت ولم تُجرّب بعد.
+
+## 210. awesome — `sindresorhus/awesome`
+- **الرابط:** https://github.com/sindresorhus/awesome
+- **وش تسوي:** الفهرس الأم لقوائم «Awesome» المصنفة في كل الموضوعات تقريباً
+- **النجوم والترخيص:** ⭐ 551,072 — CC0-1.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة مرجعية لا أداة تُثبّت.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0auzSFoeFvmnuQh7whVXFioBDHFSpkrCFtDJeBJtoSEZRANmEJf2Utn41wbZwqKCbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 211. The Book of Secret Knowledge — `trimstray/the-book-of-secret-knowledge`
+- **الرابط:** https://github.com/trimstray/the-book-of-secret-knowledge
+- **وش تسوي:** مجموعة ضخمة من القوائم والأدلة وأدوات سطر الأوامر والويب والحيل للمطورين
+- **النجوم والترخيص:** ⭐ 265,243 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مرجع يُتصفح لا يُثبّت.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02mepDVAMh9ZCyC1M2trPHSj2gpaqukZcenojZzoiKCG2mQidvHoHDz4vYhzEKAd54l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 212. AutoGPT — `Significant-Gravitas/AutoGPT`
+- **الرابط:** https://github.com/Significant-Gravitas/AutoGPT
+- **وش تسوي:** منصة وكلاء ذكاء اصطناعي ذاتيي التنفيذ لبناء وتشغيل وكلاء مستمرين
+- **النجوم والترخيص:** ⭐ 188,449 — مزدوج: Polyform Shield لأجزاء المنصة وتراخيص أخرى لبقية المجلدات (راجع ملف LICENSE)، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكيل ذاتي؛ لا يُمنح صلاحيات واسعة دون عزل وحدود تكلفة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0acjgeFg4vWMkCb5pWrJpYEGokQNFcRfNavrvUMChv9ZEsgiPABJvpNjLj2ywgH52l&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 213. The Art of Command Line — `jlevy/the-art-of-command-line`
+- **الرابط:** https://github.com/jlevy/the-art-of-command-line
+- **وش تسوي:** دليل إتقان سطر الأوامر في صفحة واحدة من الأساسيات إلى الحيل المتقدمة
+- **النجوم والترخيص:** ⭐ 162,945 — لا ملف ترخيص في الجذر وجدته وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ دليل مرجعي؛ غياب الترخيص يعني حقوق النشر محفوظة افتراضياً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02e6fTg4MtXXnwJHP5qYHxiudBVBKdq7aKDjz7eJjeN6M6NZCUXS4p1F6hTvFMRp4Sl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 214. Uptime Kuma — `louislam/uptime-kuma`
+- **الرابط:** https://github.com/louislam/uptime-kuma
+- **وش تسوي:** أداة مراقبة توفر الخدمات والمواقع ذاتية الاستضافة بواجهة بسيطة
+- **النجوم والترخيص:** ⭐ 95,431 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مناسبة لمراقبة مشاريعنا عند الحاجة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0dstYXk9vYEgQbShoc5q4hV67WFtc2AhJEnXxarYmxATZbzi5hERrBWpfdYw7keXBl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 215. Caddy — `caddyserver/caddy`
+- **الرابط:** https://github.com/caddyserver/caddy
+- **وش تسوي:** خادم ويب سريع بـHTTPS تلقائي وإعداد بسيط
+- **النجوم والترخيص:** ⭐ 80,195 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ بديل أبسط من nginx لاستضافة المشاريع.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0FSDL1gBwd32TwEQ4JcnoT694Jd262Qf5cvp8258AGKwShjNxWeEsyFPXSm8eLKGxl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 216. Win11Debloat — `Raphire/Win11Debloat`
+- **الرابط:** https://github.com/Raphire/Win11Debloat
+- **وش تسوي:** سكربت PowerShell لإزالة تطبيقات ويندوز 11 المثبتة مسبقاً وتعطيل التتبع
+- **النجوم والترخيص:** ⭐ 65,278 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يُقرأ السكربت ويُؤخذ نسخ احتياطي/نقطة استعادة قبل أي تشغيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0oPqQ3rPPKZrfNXTRaQhAT7oBn53ff4Pd3vEWw6gALWb8gPYyfHAoA6XjaTXScGsMl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 217. LosslessCut — `mifi/lossless-cut`
+- **الرابط:** https://github.com/mifi/lossless-cut
+- **وش تسوي:** قص وتحرير الفيديو والصوت دون فقدان جودة ودون إعادة ترميز
+- **النجوم والترخيص:** ⭐ 46,958 — GPL-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مفيد لقص المقاطع بسرعة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02xYbcBmhQxpH7dSPBMXz1k7qeHc1hnX3rf5cK4462Bnz8tQs1Stm2JauYnvBFz5Khl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 218. OpenBot — `CopilotKit/OpenBot`
+- **الرابط:** https://github.com/CopilotKit/OpenBot
+- **وش تسوي:** زملاء ذكاء اصطناعي مفتوحون لكلٍّ منهم متصفح وملفات وأدوات، يعمل على بنيتك الخاصة
+- **النجوم والترخيص:** ⭐ 15,215 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ وكلاء بمتصفح وملفات؛ عزل ومراجعة قبل منح أي حساب.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02tagxVYREEzoHKQrGWfjgR6uqg9TyWdHgrxc6gYTqZiszqFmoP6zZxyMDiL2X1CHAl — لم تُثبّت ولم تُجرّب بعد.
+
+## 219. Agent Development Kit (ADK) Python — `google/adk-python`
+- **الرابط:** https://github.com/google/adk-python
+- **وش تسوي:** حزمة Google الرسمية لتطوير وكلاء الذكاء الاصطناعي ببايثون
+- **النجوم والترخيص:** ⭐ 22,625 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ رسمي من Google؛ من قائمة «10 مستودعات رسمية لبناء AI Agents» في المنشور.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/2477439589333857/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 220. Awesome System Design Resources — `ashishps1/awesome-system-design-resources`
+- **الرابط:** https://github.com/ashishps1/awesome-system-design-resources
+- **وش تسوي:** منهج ومصادر تعلّم تصميم الأنظمة والاستعداد لمقابلاتها
+- **النجوم والترخيص:** ⭐ 43,877 — GPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مصدر تعليمي مرجعي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid0276PDS2Nsju2bYXD48g2T8rr6WUFL4TNZ8hHxubJazshmXuBCdC5JNVXNe2KG1oRol — لم تُثبّت ولم تُجرّب بعد.
+
+## 221. OpenAI Agents SDK (Python) — `openai/openai-agents-python`
+- **الرابط:** https://github.com/openai/openai-agents-python
+- **وش تسوي:** حزمة OpenAI الرسمية لبناء الوكلاء ببايثون مع أدوات وتسليم بين الوكلاء
+- **النجوم والترخيص:** ⭐ 31,156 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ رسمي من OpenAI؛ من قائمة المستودعات الرسمية في المنشور.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/2477439589333857/ — لم تُثبّت ولم تُجرّب بعد.
+
+## 222. Agent Skills (Addy Osmani) — `addyosmani/agent-skills`
+- **الرابط:** https://github.com/addyosmani/agent-skills
+- **وش تسوي:** مهارات هندسية احترافية لوكلاء البرمجة بالذكاء الاصطناعي
+- **النجوم والترخيص:** ⭐ 124,177 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُراجع أي مهارة قبل تفعيلها.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0B27C4dKmSeDWqZNUKS6FuQQ7Z6ehMCpYdbPeZ9jZU8cyN7Nbk5tccfCXRawL6N5Hl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 223. CS Video Courses — `developer-y/cs-video-courses`
+- **الرابط:** https://github.com/developer-y/cs-video-courses
+- **وش تسوي:** تجميعة ضخمة لكورسات فيديو في علوم الحاسوب مصنفة بالموضوع
+- **النجوم والترخيص:** ⭐ 85,159 — لا ملف ترخيص في الجذر وجدته وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ قائمة روابط تعليمية؛ غياب الترخيص يعني حقوق النشر محفوظة افتراضياً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid022UpcAu7eGifDLXSDf4jBttKhKFEpegRRd1wUZSXTefW7yKqpUVtvVobLAxBRuZkMl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 224. Claude How-To — `luongnv89/claude-howto`
+- **الرابط:** https://github.com/luongnv89/claude-howto
+- **وش تسوي:** دليل بصري خطوة بخطوة من البرومبتات إلى سير عمل Claude والوكلاء والمهارات
+- **النجوم والترخيص:** ⭐ 47,984 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ دليل تعليمي عملي.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid02ooifmj5nq3A6kZ6JK2UWrdkfcPUBmJQpeUYmJ9tJjV9kes47F2rrrUpBvTtsm7rel&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 225. Future AGI — `future-agi/future-agi`
+- **الرابط:** https://github.com/future-agi/future-agi
+- **وش تسوي:** منصة مفتوحة المصدر لبناء وكلاء يتحسنون ذاتياً: محاكاة وتقييم وتتبع وحواجز أمان
+- **النجوم والترخيص:** ⭐ 2,428 — Apache-2.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مشروع أصغر نجوماً؛ يُقيّم قبل الاعتماد.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid034X12ZRsFZKwwUUnkkPNrmcLLzskJ8QfsASs3qVBg1mbhvyXHkpaNGN3T5TnGDNLbl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 226. Clean Your Phone — `Mingo07-dev/Clean_your_phone`
+- **الرابط:** https://github.com/Mingo07-dev/Clean_your_phone
+- **وش تسوي:** تنظيف وإزالة تطبيقات أندرويد الزائدة بمساعدة Claude Code دون روت، مع نسخ احتياطي وموافقة قبل الحذف
+- **النجوم والترخيص:** ⭐ 269 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مشروع صغير حديث؛ لا حذف دون نسخ احتياطي ومراجعة القائمة.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0wNfgNkxFkURARwGupjeLbm93NxZJGJGd7DWWJvKPpDNcwH8KjgmWLE76uDf297aHl — لم تُثبّت ولم تُجرّب بعد.
+
+## 227. Automate Faceless Content — `cporter202/automate-faceless-content`
+- **الرابط:** https://github.com/cporter202/automate-faceless-content
+- **وش تسوي:** دليل وكورس أتمتة محتوى فيديو بدون ظهور الوجه ونشره على المنصات
+- **النجوم والترخيص:** ⭐ 3,401 — لا ملف ترخيص في الجذر وجدته وقت الفحص، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ محتوى تعليمي؛ غياب الترخيص يعني حقوق النشر محفوظة افتراضياً.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid02p2cRc2KGVZGLUKbHuR2sUxEQFXu654k3oFGS8wnBTrcUghxNpFRdwXW7mqjgrDBGl — لم تُثبّت ولم تُجرّب بعد.
+
+## 228. Digital Marketing Pro — `indranilbanerjee/digital-marketing-pro`
+- **الرابط:** https://github.com/indranilbanerjee/digital-marketing-pro
+- **وش تسوي:** إضافة تسويق رقمي بالذكاء الاصطناعي مفتوحة المصدر بمهارات ووكلاء متخصصين للوكالات والفرق
+- **النجوم والترخيص:** ⭐ 1,022 — AGPL-3.0، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ أعداد المهارات والوكلاء في المنشور ادعاءات لم أتحقق منها؛ تُراجع المهارات قبل التفعيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Ibrahim Khalil: https://www.facebook.com/IbrahiimKhallil/posts/pfbid02nAPJ7eepA3bHidANK7qhQ1LjNNiwZ3Ztw79KZTVMxiXdYFRwxt4XWTehX9v6odVrl — لم تُثبّت ولم تُجرّب بعد.
+
+## 229. AetherViz Master — `andyhuo520/aetherviz-master`
+- **الرابط:** https://github.com/andyhuo520/aetherviz-master
+- **وش تسوي:** مهارة تصور بيانات تفاعلي بـThree.js وSVG مدعومة بالذكاء الاصطناعي
+- **النجوم والترخيص:** ⭐ 1,807 — MIT، آخر تحديث 2026-12-11
+- **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ مهارة واحدة؛ تُراجع قبل التفعيل.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Mulk Allah Alsadi: https://www.facebook.com/mulkallah7703/posts/pfbid02YCPizovqP5YSFPrjzmFtMMRoFcQR8osutm59iSyuDfSaJAsBvfDEXzPhtMA6eTJCl — لم تُثبّت ولم تُجرّب بعد.
