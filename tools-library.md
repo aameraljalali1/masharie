@@ -3114,3 +3114,38 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 27,115 — MIT، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك The World of Data: https://www.facebook.com/permalink.php?story_fbid=pfbid0MqAoW7kSUtY1F97eT32LoqpKr4EiUhFhysaCrUttf1HPKLPtkVqhapiJ5wWyUzBbl&id=61568751478861 — لم تُثبّت ولم تُجرّب بعد.
+
+## 410. keras — `keras-team/keras`
+- **الرابط:** https://github.com/keras-team/keras
+- **وش تسوي:** مكتبة تعلّم عميق لبناء الشبكات العصبية وتدريبها بسهولة
+- **النجوم والترخيص:** ⭐ 64,478 — Apache-2.0، آخر تحديث 2026-12-12
+- **فحص مساعد (2026-12-12):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0tKXx8667rApRdZffxN8nKshHSx7zPCrvrXNKTDsv8q1VsEZCPKPWCLTX2QRuapbsl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 411. mkcert — `FiloSottile/mkcert`
+- **الرابط:** https://github.com/FiloSottile/mkcert
+- **وش تسوي:** أداة بسيطة بدون إعداد لصنع شهادات تطوير محلية موثوقة بأي أسماء
+- **النجوم والترخيص:** ⭐ 60,104 — BSD-3-Clause، آخر تحديث 2024-08-13
+- **فحص مساعد (2026-12-12):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02Rcc8LRnRMU5k8c9QSH6sDrnUnnevczEE1uZKmFbEDn16iN4pZGRbXjbZ9XoT9fJjl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 412. localstack — `localstack/localstack`
+- **الرابط:** https://github.com/localstack/localstack
+- **وش تسوي:** محاكاة محلية كاملة لخدمات AWS لتطوير واختبار تطبيقات السحابة وServerless دون اتصال — المستودع مؤرشف
+- **النجوم والترخيص:** ⭐ 65,090 — Apache-2.0، آخر تحديث 2026-03-23، مؤرشف (archived)
+- **فحص مساعد (2026-12-12):** ✅ موجود على GitHub بالاسم الحالي لكنه مؤرشف (archived)؛ تحقق الوجود والنجوم، والترخيص Apache-2.0 من ملف LICENSE.txt.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02Rcc8LRnRMU5k8c9QSH6sDrnUnnevczEE1uZKmFbEDn16iN4pZGRbXjbZ9XoT9fJjl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد، وتنبيه: مؤرشف فلا تحديثات جديدة متوقعة.
+
+## 413. ultralytics — `ultralytics/ultralytics`
+- **الرابط:** https://github.com/ultralytics/ultralytics
+- **وش تسوي:** نماذج YOLO لكشف الأجسام وتجزئة الصور وتصنيفها وتقدير الوضعيات وتتبع الأجسام
+- **النجوم والترخيص:** ⭐ 64,204 — AGPL-3.0، آخر تحديث 2026-12-12
+- **فحص مساعد (2026-12-12):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02Rcc8LRnRMU5k8c9QSH6sDrnUnnevczEE1uZKmFbEDn16iN4pZGRbXjbZ9XoT9fJjl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
+
+## 414. sniffnet — `GyulyVGC/sniffnet`
+- **الرابط:** https://github.com/GyulyVGC/sniffnet
+- **وش تسوي:** مراقبة حركة الشبكة بواجهة مريحة وسهلة
+- **النجوم والترخيص:** ⭐ 43,828 — Apache-2.0، آخر تحديث 2026-12-12
+- **فحص مساعد (2026-12-12):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
+- **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0B4XG7ELVR3DcxQQStsfQxGDmYqvaLkWV8uNpT2LUh1ejoEnwT6zte61NErH6Qc4Ul&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
