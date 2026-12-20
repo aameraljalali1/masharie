@@ -3582,3 +3582,248 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **النجوم والترخيص:** ⭐ 0 — لا ملف ترخيص في المستودع، آخر تحديث 2025-12-26
 - **فحص مساعد (2026-12-18):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2025-12-25.
 - **الحالة عندنا:** 📥 مسجلة فقط، من حساب Notef ‏(@notef_fn)، مصنفة «ما تحتاجها الحين».
+
+## 477. diagram-design — `cathrynlavery/diagram-design`
+- **الرابط:** https://github.com/cathrynlavery/diagram-design
+- **وش تسوي:** Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+- **النجوم والترخيص:** ⭐ 83,103 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-04-16.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Chris KE، مصنفة «ما تحتاجها الحين». الزبدة: تصميم مخططات تحريرية للوكلاء. الوسوم: ai, design, dev.
+
+## 478. skills — `ibelick/skills`
+- **الرابط:** https://github.com/ibelick/skills
+- **وش تسوي:** Making things with agents.
+- **النجوم والترخيص:** ⭐ 3,525 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-11-30.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Chris KE، مصنفة «ما تحتاجها الحين». الزبدة: مهارات صناعة بالوكلاء. الوسوم: ai, dev.
+
+## 479. cpp-3d-styles — `petergpt/cpp-3d-styles`
+- **الرابط:** https://github.com/petergpt/cpp-3d-styles
+- **وش تسوي:** Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
+- **النجوم والترخيص:** ⭐ 2,376 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-12-11.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Chris KE، مصنفة «ما تحتاجها الحين». الزبدة: أنماط أنيميشن ثلاثية الأبعاد. الوسوم: media, dev.
+
+## 480. freefall — `walidboulanouar/freefall`
+- **الرابط:** https://github.com/walidboulanouar/freefall
+- **وش تسوي:** The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- **النجوم والترخيص:** ⭐ 34,831 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-12-15.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Chris KE، مصنفة «ما تحتاجها الحين». الزبدة: وكيل صوت وشاشة للماك. الوسوم: ai, apple. ⚠️ يحتاج Mac
+
+## 481. voicebox — `jamiepine/voicebox`
+- **الرابط:** https://github.com/jamiepine/voicebox
+- **وش تسوي:** The open-source AI voice studio. Clone, dictate, create.
+- **النجوم والترخيص:** ⭐ 63,252 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-01-25.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Chris KE، مصنفة «ما تحتاجها الحين». الزبدة: استوديو صوت ذكاء مفتوح. الوسوم: ai, media.
+
+## 482. rscode — `rokartur/rscode`
+- **الرابط:** https://github.com/rokartur/rscode
+- **وش تسوي:** Visual Studio Code, rebuilt in Rust
+- **النجوم والترخيص:** ⭐ 13,950 — Apache-2.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-11-25.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Hicham Taleb، مصنفة «ما تحتاجها الحين». الزبدة: محرر VS Code بلغة Rust. الوسوم: dev, tools.
+
+## 483. mcp-for-blender — `ahujasid/mcp-for-blender`
+- **الرابط:** https://github.com/ahujasid/mcp-for-blender
+- **وش تسوي:** Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+- **النجوم والترخيص:** ⭐ 40,201 — GPL-3.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2025-03-07.
+- **الحالة عندنا:** 📥 مسجلة فقط، من Hicham Taleb، مصنفة «ما تحتاجها الحين». الزبدة: تحكم Blender بنماذج اللغة. الوسوم: ai, design, media. ⚠️ يحتاج Blender
+
+## 484. NanoSkydive — `TianyuCodings/NanoSkydive`
+- **الرابط:** https://github.com/TianyuCodings/NanoSkydive
+- **وش تسوي:** A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.
+- **النجوم والترخيص:** ⭐ 159 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-12-15.
+- **الحالة عندنا:** 📥 مسجلة فقط، من MedHachim، مصنفة «ما تحتاجها الحين». الزبدة: وكيل سطح مكتب خفيف. الوسوم: ai, tools.
+
+## 485. quant-strategies — `Carm1ne6/quant-strategies`
+- **الرابط:** https://github.com/Carm1ne6/quant-strategies
+- **وش تسوي:** The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewater & WorldQuant published, 10 bots on SEC 13F & CFTC hedge fund data and 10 desks. Codex, Claude Code & Grok Bot.
+- **النجوم والترخيص:** ⭐ 397 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-12-10.
+- **الحالة عندنا:** 📥 مسجلة فقط، من MedHachim، مصنفة «ما تحتاجها الحين». الزبدة: استراتيجيات تداول كمية بالذكاء. الوسوم: ai, tools.
+
+## 486. hangeul-gosu — `yoorrard/hangeul-gosu`
+- **الرابط:** https://github.com/yoorrard/hangeul-gosu
+- **وش تسوي:** 한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원
+- **النجوم والترخيص:** ⭐ 168 — MIT، آخر تحديث 2026-12-17
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-12-06.
+- **الحالة عندنا:** 📥 مسجلة فقط، من MedHachim، مصنفة «ما تحتاجها الحين». الزبدة: مستندات كورية بالذكاء. الوسوم: ai, tools.
+
+## 487. explainer-video — `doorlessai/explainer-video`
+- **الرابط:** https://github.com/doorlessai/explainer-video
+- **وش تسوي:** Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+- **النجوم والترخيص:** ⭐ 4,107 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2026-12-06.
+- **الحالة عندنا:** 📥 مسجلة فقط، من The World of Data، مصنفة «ما تحتاجها الحين». الزبدة: فيديوهات شرح بأسلوب القنوات. الوسوم: ai, media, design.
+
+## 488. meilisearch — `meilisearch/meilisearch`
+- **الرابط:** https://github.com/meilisearch/meilisearch
+- **وش تسوي:** A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
+- **النجوم والترخيص:** ⭐ 60,267 — NOASSERTION، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2018-04-23.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: محرك بحث فائق السرعة. الوسوم: dev, tools.
+
+## 489. tidb — `pingcap/tidb`
+- **الرابط:** https://github.com/pingcap/tidb
+- **وش تسوي:** TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.
+- **النجوم والترخيص:** ⭐ 40,846 — Apache-2.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2015-09-06.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: قاعدة بيانات موزعة للوكلاء. الوسوم: dev, ai.
+
+## 490. personal-security-checklist — `lissy93/personal-security-checklist`
+- **الرابط:** https://github.com/lissy93/personal-security-checklist
+- **وش تسوي:** 🔒 A compiled checklist of 300+ tips for protecting digital security and privacy in 2026
+- **النجوم والترخيص:** ⭐ 23,062 — NOASSERTION، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2018-03-02.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: قائمة حماية الأمان الرقمي. الوسوم: tools.
+
+## 491. cal.diy — `calcom/cal.diy`
+- **الرابط:** https://github.com/calcom/cal.diy
+- **وش تسوي:** Scheduling infrastructure for absolutely everyone.
+- **النجوم والترخيص:** ⭐ 50,968 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2021-03-22.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: بنية جدولة مواعيد مفتوحة. الوسوم: tools, dev.
+
+## 492. ijkplayer — `bilibili/ijkplayer`
+- **الرابط:** https://github.com/bilibili/ijkplayer
+- **وش تسوي:** Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox support.
+- **النجوم والترخيص:** ⭐ 33,240 — GPL-2.0، آخر تحديث 2026-12-19
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2013-06-03.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: مشغل فيديو أندرويد وآيفون. الوسوم: media, android, apple.
+
+## 493. full-stack-fastapi-template — `fastapi/full-stack-fastapi-template`
+- **الرابط:** https://github.com/fastapi/full-stack-fastapi-template
+- **وش تسوي:** Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.
+- **النجوم والترخيص:** ⭐ 46,511 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2019-02-23.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: قالب تطبيق ويب متكامل. الوسوم: dev.
+
+## 494. postiz-app — `gitroomhq/postiz-app`
+- **الرابط:** https://github.com/gitroomhq/postiz-app
+- **وش تسوي:** 📨 The ultimate agentic social media scheduling tool 🤖
+- **النجوم والترخيص:** ⭐ 44,195 — AGPL-3.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2023-07-08.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: جدولة سوشيال ميديا بالوكلاء. الوسوم: ai, tools.
+
+## 495. Made-With-ML — `GokuMohandas/Made-With-ML`
+- **الرابط:** https://github.com/GokuMohandas/Made-With-ML
+- **وش تسوي:** Learn how to develop, deploy and iterate on production-grade ML applications.
+- **النجوم والترخيص:** ⭐ 50,464 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2018-11-05.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: تعلم تطبيقات تعلم آلي إنتاجية. الوسوم: ai, dev.
+
+## 496. algo — `trailofbits/algo`
+- **الرابط:** https://github.com/trailofbits/algo
+- **وش تسوي:** Set up a personal VPN in the cloud
+- **النجوم والترخيص:** ⭐ 30,531 — AGPL-3.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2016-05-15.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: VPN شخصي في السحابة. الوسوم: tools. ⚠️ يحتاج خادم سحابي
+
+## 497. awesome-machine-learning — `josephmisiti/awesome-machine-learning`
+- **الرابط:** https://github.com/josephmisiti/awesome-machine-learning
+- **وش تسوي:** A curated list of awesome Machine Learning frameworks, libraries and software.
+- **النجوم والترخيص:** ⭐ 75,031 — NOASSERTION، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2014-07-15.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: قائمة مكتبات تعلم آلي. الوسوم: ai.
+
+## 498. spaCy — `explosion/spaCy`
+- **الرابط:** https://github.com/explosion/spaCy
+- **وش تسوي:** 💫 Industrial-strength Natural Language Processing (NLP) in Python
+- **النجوم والترخيص:** ⭐ 34,154 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2014-07-03.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: معالجة لغة طبيعية بايثون. الوسوم: ai, dev.
+
+## 499. cockroach — `cockroachdb/cockroach`
+- **الرابط:** https://github.com/cockroachdb/cockroach
+- **وش تسوي:** CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.
+- **النجوم والترخيص:** ⭐ 32,692 — NOASSERTION، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2014-02-06.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: قاعدة SQL موزعة سحابية. الوسوم: dev.
+
+## 500. 100-Days-Of-ML-Code — `Avik-Jain/100-Days-Of-ML-Code`
+- **الرابط:** https://github.com/Avik-Jain/100-Days-Of-ML-Code
+- **وش تسوي:** 100 Days of ML Coding
+- **النجوم والترخيص:** ⭐ 52,092 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2018-07-05.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: مئة يوم برمجة تعلم آلي. الوسوم: ai.
+
+## 501. ScreenToGif — `NickeManarin/ScreenToGif`
+- **الرابط:** https://github.com/NickeManarin/ScreenToGif
+- **وش تسوي:** 🎬 ScreenToGif allows you to record a selected area of your screen, edit and save it as a gif or video.
+- **النجوم والترخيص:** ⭐ 28,101 — MS-PL، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2016-08-02.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: تسجيل شاشة وتحويل GIF. الوسوم: media, win, tools. ⚠️ يحتاج Windows
+
+## 502. chroma — `chroma-core/chroma`
+- **الرابط:** https://github.com/chroma-core/chroma
+- **وش تسوي:** Search infrastructure for AI
+- **النجوم والترخيص:** ⭐ 29,914 — Apache-2.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2022-10-05.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: بنية بحث للذكاء الاصطناعي. الوسوم: ai, dev.
+
+## 503. crowdsec — `crowdsecurity/crowdsec`
+- **الرابط:** https://github.com/crowdsecurity/crowdsec
+- **وش تسوي:** Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
+- **النجوم والترخيص:** ⭐ 16,194 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2020-05-15.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: حماية خوادم من الهجمات. الوسوم: tools, dev.
+
+## 504. livekit — `livekit/livekit`
+- **الرابط:** https://github.com/livekit/livekit
+- **وش تسوي:** End-to-end realtime stack for connecting humans and AI
+- **النجوم والترخيص:** ⭐ 22,768 — Apache-2.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2020-09-30.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: اتصال فوري بشر وذكاء. الوسوم: ai, dev, media.
+
+## 505. wazuh — `wazuh/wazuh`
+- **الرابط:** https://github.com/wazuh/wazuh
+- **وش تسوي:** Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.
+- **النجوم والترخيص:** ⭐ 18,318 — NOASSERTION، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2015-08-11.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: منصة أمان ومراقبة مفتوحة. الوسوم: tools.
+
+## 506. hls.js — `video-dev/hls.js`
+- **الرابط:** https://github.com/video-dev/hls.js
+- **وش تسوي:** HLS.js is a JavaScript library that plays HLS in browsers with support for MSE.
+- **النجوم والترخيص:** ⭐ 17,103 — NOASSERTION، آخر تحديث 2026-12-19
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2015-01-30.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: تشغيل HLS في المتصفح. الوسوم: media, dev.
+
+## 507. awesome-scalability — `binhnguyennus/awesome-scalability`
+- **الرابط:** https://github.com/binhnguyennus/awesome-scalability
+- **وش تسوي:** The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
+- **النجوم والترخيص:** ⭐ 76,654 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2017-12-27.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: أنماط أنظمة ضخمة قابلة للتوسع. الوسوم: dev.
+
+## 508. hosts — `StevenBlack/hosts`
+- **الرابط:** https://github.com/StevenBlack/hosts
+- **وش تسوي:** 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories.
+- **النجوم والترخيص:** ⭐ 31,623 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2012-04-12.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: حظر إعلانات بملفات hosts. الوسوم: tools.
+
+## 509. AI-For-Beginners — `microsoft/AI-For-Beginners`
+- **الرابط:** https://github.com/microsoft/AI-For-Beginners
+- **وش تسوي:** 12 Weeks, 24 Lessons, AI for All!
+- **النجوم والترخيص:** ⭐ 72,064 — MIT، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2021-03-03.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: كورس ذكاء للمبتدئين. الوسوم: ai.
+
+## 510. appwrite — `appwrite/appwrite`
+- **الرابط:** https://github.com/appwrite/appwrite
+- **وش تسوي:** The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+- **النجوم والترخيص:** ⭐ 59,100 — BSD-3-Clause، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2019-04-08.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: سحابة مفتوحة للمطورين والوكلاء. الوسوم: dev, ai.
+
+## 511. warp — `warpdotdev/warp`
+- **الرابط:** https://github.com/warpdotdev/warp
+- **وش تسوي:** Warp is an agentic development environment, born out of the terminal.
+- **النجوم والترخيص:** ⭐ 66,367 — AGPL-3.0، آخر تحديث 2026-12-20
+- **فحص مساعد (2026-12-20):** ✅ موجود بالاسم القانوني، غير مؤرشف، أُنشئ 2021-07-08.
+- **الحالة عندنا:** 📥 مسجلة فقط، من إبراهيم زكى، مصنفة «ما تحتاجها الحين». الزبدة: بيئة تطوير طرفية بالوكلاء. الوسوم: dev, ai, tools.
