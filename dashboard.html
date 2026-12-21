@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- جسر masharie: قورن 2026-12-18 بداشبورد projects-dashboard عند مساعد (459 مستودعاً، 1,285 رابط ذكاء اصطناعي، 44 منشور Muse، أقسام سهيل)؛ هذا الملف مرجع التصميم والتعليمات في dashboard-instructions.md -->
+<!-- جسر masharie: حُدّث 2026-12-21: عدادات متحركة (525 مستودعاً، 1,285 رابط ذكاء اصطناعي، 59 منشور Muse، الجولة 13 باقي 4 عند 529)؛ هذا الملف مرجع التصميم والتعليمات في dashboard-instructions.md -->
 <html lang="ar" dir="rtl" data-theme="light">
 <head>
 <meta charset="utf-8">
@@ -296,6 +296,35 @@ html[data-theme=dark] .wx::before{background:radial-gradient(circle at 85% 0%,rg
   <div class="stat s4"><span class="si">💬</span><h3>الردود</h3><div class="n">0</div><small>لا ردود حتى الآن</small></div>
  </div>
 
+
+<!-- عدادات متحركة 2026-12-21 بأسلوب ola/Anime.js محلياً -->
+<style>
+.lib-counters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(16px*var(--d,1));margin-top:calc(16px*var(--d,1))}
+.lib-counter{display:block;padding:calc(16px*var(--d,1)) 16px;border-radius:var(--r,20px);text-decoration:none;color:var(--ink);background:var(--card);box-shadow:var(--clay)}
+.lib-counter .n{font-size:32px;font-weight:800}
+.lib-counter small{display:block;font-size:12.5px;color:var(--mute);font-weight:600}
+.round-bar{margin-top:calc(16px*var(--d,1));padding:calc(16px*var(--d,1));border-radius:var(--r,20px);background:var(--card);box-shadow:var(--clay);color:var(--ink)}
+.round-track{height:14px;border-radius:99px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden;margin-top:10px}
+.round-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#10b981,#f59e0b)}
+@media(max-width:640px){.lib-counters{grid-template-columns:1fr}.lib-counter .n{font-size:28px}}
+</style>
+<div class="lib-counters" aria-label="عدادات المكتبة">
+ <a class="lib-counter" href="#store"><div class="n" data-count="525">0</div><small>مستودعاً في مكتبة GitHub</small></a>
+ <a class="lib-counter" href="#aisites"><div class="n" data-count="1285">0</div><small>رابط ذكاء اصطناعي</small></a>
+ <a class="lib-counter" href="#store"><div class="n" data-count="59">0</div><small>منشور Muse</small></a>
+</div>
+<div class="round-bar" role="progressbar" aria-label="تقدم الجولة 13: 36 من 40، باقي 4 للوصول إلى 529" aria-valuemin="0" aria-valuemax="40" aria-valuenow="36">
+ <b>الجولة 13</b> <span id="round-txt">0 من 40 · باقي 4 عند 529</span>
+ <div class="round-track"><div class="round-fill" id="round-fill"></div></div>
+</div>
+<script>
+(function(){var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fmt(n){return n.toLocaleString('en-US')}
+function run(el,to,dur,cb){if(reduce){cb(to);return}var s=null;function f(ts){if(!s)s=ts;var p=Math.min(1,(ts-s)/dur);var e=1-Math.pow(1-p,3);cb(Math.round(to*e));if(p<1)requestAnimationFrame(f);else cb(to)}requestAnimationFrame(f)}
+document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count;run(el,to,1400,function(v){el.textContent=fmt(v)})});
+var fill=document.getElementById('round-fill'),txt=document.getElementById('round-txt');
+run(fill,36,1400,function(v){fill.style.width=(v/40*100)+'%';txt.textContent=v+' من 40 · باقي 4 عند 529'});})();
+</script>
  <div class="row2">
   <div class="card"><div class="ch"><h3>نشاط التقديم</h3><span class="pill" id="rng">ديسمبر</span></div><div class="bars" id="bars"></div><div class="blab" id="blab"></div></div>
   <div class="card"><div class="ch"><h3>حالة الوظائف</h3><a class="pill" href="#jobs">عرض الكل</a></div><div class="dn"><div class="donut" id="donut"></div><ul id="legend"></ul></div></div>
